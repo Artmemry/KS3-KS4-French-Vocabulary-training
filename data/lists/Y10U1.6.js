@@ -7,7 +7,7 @@
 BBA.list("Y10U1.6", [
   ["Avant de", "Before;before doing something"],
   ["Mon ami voudrait aller", "My friend would like to go"],
-  ["j'adore", "I love;l love"],
+  ["j'adore", "I love"],
   ["je déteste", "I hate"],
   ["le pire;pire", "worst"],
   ["aimer", "to like;like"],

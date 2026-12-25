@@ -19,7 +19,7 @@ BBA.list("Y10U1.10", [
   ["écouteurs", "headphones;earbuds"],
   ["groupe", "group;band"],
   ["instrument", "instrument"],
-  ["membre", "membre"],
+  ["le membre;membre", "member"],
   ["je suis", "I am;i'm"],
   ["Je me suis coupé", "I cut myself (m)"],
   ["Je me suis coupée", "I cut myself (f)"],

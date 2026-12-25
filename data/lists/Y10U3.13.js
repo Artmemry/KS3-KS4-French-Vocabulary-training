@@ -7,7 +7,7 @@
 BBA.list("Y10U3.13", [
   ["poser une question", "to ask a question"],
   ["répondre à une question", "to answer a question"],
-  ["l'activité", "activity"],
+  ["l'activité;activité", "activity"],
   ["boire", "to drink"],
   ["bien sûr", "of course"],
   ["fastfood", "fast food;fast food restaurant"],
@@ -33,7 +33,5 @@ BBA.list("Y10U3.13", [
   ["mener", "to lead"],
   ["rester", "to stay"],
   ["se reposer", "to rest"],
-  ["mars", "March"],
-  ["activity", "activité"],
-  ["to rest", "se reposer"]
+  ["mars", "March"]
 ]);

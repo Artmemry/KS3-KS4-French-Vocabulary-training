@@ -13,8 +13,8 @@ BBA.list("Y10U2.8", [
   ["vert", "green"],
   ["longtemps", "a long time;long time"],
   ["ne...personne", "not anyone;no-one"],
-  ["personne", "nobody"],
-  ["court", "short"],
+  ["personne;la personne", "nobody;people;person"],
+  ["court", "short;she runs;he runs;it runs"],
   ["grand;grande", "big;tall;large"],
   ["gris", "grey"],
   ["long;longue", "long"],
@@ -33,7 +33,6 @@ BBA.list("Y10U2.8", [
   ["le grand-père", "grandfather;grandad"],
   ["les grands-parents;grands-parents", "grandparents;grand-parents;grand parents"],
   ["le parent", "parent"],
-  ["la personne", "people;person;nobody"],
   ["la sœur", "sister"],
   ["familial", "related to family"],
   ["leur", "their"],
@@ -48,6 +47,5 @@ BBA.list("Y10U2.8", [
   ["l'image", "image;picture"],
   ["la photo", "photo"],
   ["décrire", "to describe;describe"],
-  ["playground;court", "cour"],
-  ["she runs;he runs;it runs", "court"]
+  ["cour", "playground;court"]
 ]);

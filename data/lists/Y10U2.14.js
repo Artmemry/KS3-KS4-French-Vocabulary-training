@@ -17,7 +17,5 @@ BBA.list("Y10U2.14", [
   ["généralement", "generally"],
   ["l'occasion", "occasion;chance;opportunity"],
   ["avec", "with"],
-  ["vrai", "true;correct;right"],
-  ["correct;true", "vrai"],
-  ["generally", "généralement"]
+  ["vrai", "true;correct;right"]
 ]);

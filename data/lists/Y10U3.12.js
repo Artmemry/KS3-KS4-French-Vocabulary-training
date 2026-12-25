@@ -6,10 +6,10 @@
    progress as long as its French stays the same. */
 BBA.list("Y10U3.12", [
   ["sport", "sport"],
-  ["le cours", "the lesson;the school year;the course"],
-  ["l'activité", "activity"],
+  ["le cours;cours;cours!", "the lesson;the school year;the course;run;run!"],
+  ["l'activité;activité", "activity"],
   ["choisir", "to choose;choose"],
-  ["la basket", "trainer"],
+  ["la basket;basket", "trainer;basketball"],
   ["boire", "to drink"],
   ["végan", "vegan"],
   ["végétarien", "vegetarian"],
@@ -29,15 +29,12 @@ BBA.list("Y10U3.12", [
   ["fois", "time"],
   ["le pied;pied", "the foot;foot"],
   ["le courage", "courage;bravery"],
-  ["activity", "activité"],
   ["athletics", "athlétisme"],
-  ["basketball", "basket"],
-  ["football", "foot"],
+  ["foot", "football"],
   ["handball", "handball"],
-  ["swimming", "natation"],
+  ["natation", "swimming"],
   ["tennis", "tennis"],
-  ["bike;bicycle;cycling", "vélo"],
-  ["ran", "couru"],
-  ["to run", "courir"],
-  ["run;run!", "cours;cours!"]
+  ["vélo", "bike;bicycle;cycling"],
+  ["couru", "ran"],
+  ["courir", "to run"]
 ]);

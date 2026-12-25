@@ -7,9 +7,8 @@
 BBA.list("Y10U3.11", [
   ["choisir", "to choose;choose"],
   ["le déjeuner;déjeuner", "lunch"],
-  ["le goûter", "snack"],
+  ["le goûter;goûter", "snack;to taste;to try"],
   ["un café;un cafe", "coffee;cafe;café"],
-  ["déjeuner", "lunch"],
   ["goût", "taste"],
   ["cher", "expensive;dear"],
   ["régional", "regional"],
@@ -38,6 +37,5 @@ BBA.list("Y10U3.11", [
   ["fastfood", "fast food;fast food restaurant"],
   ["restaurant", "restaurant"],
   ["à emporter", "to take away"],
-  ["goûter", "to taste;to try"],
   ["servir", "to serve;serve"]
 ]);

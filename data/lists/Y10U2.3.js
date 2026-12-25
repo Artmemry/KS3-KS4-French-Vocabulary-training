@@ -20,13 +20,13 @@ BBA.list("Y10U2.3", [
   ["longtemps", "a long time;long time"],
   ["petit-déjeuner", "breakfast"],
   ["ne...personne", "not anyone;no-one"],
-  ["personne", "nobody"],
+  ["personne;la personne", "nobody;people;person"],
   ["nous avons", "we have"],
   ["vous avez", "you guys have"],
   ["blond", "blond"],
   ["châtain;brun", "brown"],
   ["clair", "light;bright"],
-  ["court", "short"],
+  ["court", "short;she runs;he runs;it runs"],
   ["grand;grande", "big;tall;large"],
   ["gris", "grey"],
   ["long;longue", "long"],
@@ -60,7 +60,6 @@ BBA.list("Y10U2.3", [
   ["le lapin", "rabbit"],
   ["l'oncle", "uncle"],
   ["le parent", "parent"],
-  ["la personne", "people;person;nobody"],
   ["la sœur", "sister"],
   ["la tante;tante", "aunt;auntie;aunty"],
   ["dans", "in;inside"],
@@ -68,6 +67,5 @@ BBA.list("Y10U2.3", [
   ["s'appeler", "to be called"],
   ["avoir", "to have;have"],
   ["avoir ... ans;avoir...ans", "to be ... years old;to be...years old"],
-  ["playground;court", "cour"],
-  ["she runs;he runs;it runs", "court"]
+  ["cour", "playground;court"]
 ]);

@@ -68,8 +68,6 @@ BBA.list("Y10U3.19", [
   ["majeur;majeure", "major;main"],
   ["aussi", "also;as well;too"],
   ["aussi...que;aussi que", "as...as;as as"],
-  ["also", "aussi"],
-  ["as...as", "aussi...que"],
   ["ainsi", "so;thus"],
   ["cependant;pourtant;toutefois", "however"],
   ["couple", "couple"]

@@ -18,7 +18,7 @@ BBA.list("Y10U2.7", [
   ["génial", "great;awesome;amazing;brilliant"],
   ["mauvais", "bad"],
   ["tout", "all"],
-  ["organiser", "to organise;to organize;organise"],
+  ["organiser", "to organise;organise"],
   ["donner son avis", "to give one's opinion"],
   ["le matin", "morning"],
   ["le soir", "evening"],
@@ -82,6 +82,5 @@ BBA.list("Y10U2.7", [
   ["la date", "the date;date"],
   ["Son anniversaire c'est le", "His birthday is the;Her birthday is the"],
   ["tous", "everyone;all of them"],
-  ["tout le monde", "everybody;everyone"],
-  ["late", "tard"]
+  ["tout le monde", "everybody;everyone"]
 ]);

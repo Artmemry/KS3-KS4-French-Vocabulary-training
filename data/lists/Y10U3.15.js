@@ -9,7 +9,7 @@ BBA.list("Y10U3.15", [
   ["il faut + infinitive", "we have to"],
   ["afin de", "in order to"],
   ["maintenir", "to maintain"],
-  ["fais", "I do;you do"],
+  ["fais;fais!", "I do;you do;do!"],
   ["bien sûr", "of course"],
   ["sain", "healthy"],
   ["seulement", "only"],
@@ -49,7 +49,6 @@ BBA.list("Y10U3.15", [
   ["le régime", "regime;diet"],
   ["adopter", "to adopt;adopt"],
   ["conseiller", "to advise;to give advice;advise"],
-  ["fais!", "do!"],
   ["remplacer", "to replace;swap"],
   ["résoudre", "to solve;resolve"],
   ["sois!", "be!"],
@@ -59,6 +58,5 @@ BBA.list("Y10U3.15", [
   ["il vaut mieux", "it is better to"],
   ["se reposer", "to rest"],
   ["mars", "March"],
-  ["pourtant", "yet;nonetheless"],
-  ["to rest", "se reposer"]
+  ["pourtant", "yet;nonetheless"]
 ]);

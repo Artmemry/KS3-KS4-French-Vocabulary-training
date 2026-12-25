@@ -6,7 +6,7 @@
    progress as long as its French stays the same. */
 BBA.list("Y10U2.9", [
   ["je suis en train de + infinitive", "I am in the middle of"],
-  ["le meilleur", "best"],
+  ["le meilleur;meilleur", "best;better"],
   ["être poli", "to be polite;being polite"],
   ["être ponctuel", "to be punctual;being punctual"],
   ["être responsable", "to be responsible;being responsable"],
@@ -53,7 +53,6 @@ BBA.list("Y10U2.9", [
   ["gentil", "kind (m);nice (m)"],
   ["heureux", "happy;fortunate"],
   ["indépendant", "independent"],
-  ["meilleur", "better;best"],
   ["négatif", "negative"],
   ["parfait", "perfect"],
   ["patient", "patient (m)"],

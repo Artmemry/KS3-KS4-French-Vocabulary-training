@@ -7,7 +7,7 @@
 BBA.list("Y10U2.12", [
   ["même si", "even if;even though"],
   ["je n'y vais plus", "I'm not going there anymore"],
-  ["préféré", "favourite;preferred;favorite"],
+  ["préféré", "favourite;preferred"],
   ["plus", "more"],
   ["moins", "less;minus"],
   ["moins le quart", "quarter to"],
@@ -33,8 +33,7 @@ BBA.list("Y10U2.12", [
   ["positif", "positive"],
   ["sérieux", "serious (m)"],
   ["sympa", "nice;kind"],
-  ["same", "même"],
-  ["correct;true", "vrai"],
+  ["même", "same;even"],
   ["Je pense qu'un bon ami est quelqu'un qui est vraiment sympa et gentil.", "I think that a good friend is someone who is really nice and kind"],
   ["Je ne suis pas très actif mais mon meilleur ami est vraiment sportif et il adore le sport.;Je ne suis pas très active mais mon meilleur ami est vraiment sportif et il adore le sport.", "I am not very active but my best friend is really sporty and he loves sport"],
   ["complexe", "complex;difficult"],
@@ -45,10 +44,8 @@ BBA.list("Y10U2.12", [
   ["plus que", "more;-er than;than"],
   ["ainsi", "so;thus"],
   ["également", "also;too;as well;equally"],
-  ["même", "even;same"],
   ["pourtant", "yet;nonetheless"],
   ["toujours", "always"],
   ["trop", "too much;too many"],
-  ["cependant;pourtant;toutefois", "however"],
-  ["generally", "généralement"]
+  ["cependant;pourtant;toutefois", "however"]
 ]);

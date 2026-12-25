@@ -7,7 +7,7 @@
 BBA.list("Y10U1.3", [
   ["Il y a", "There are"],
   ["il y avait", "there was;there were;there used to be"],
-  ["préféré", "favourite;preferred;favorite"],
+  ["préféré", "favourite;preferred"],
   ["jouer", "to play;play"],
   ["raconter", "to tell;tell"],
   ["célèbre", "famous"],
@@ -25,6 +25,5 @@ BBA.list("Y10U1.3", [
   ["recommander", "to recommend"],
   ["s'identifier à", "to identify with;relate to"],
   ["le genre", "genre;type;sort"],
-  ["Il y aura", "there will be"],
-  ["to play", "jouer"]
+  ["Il y aura", "there will be"]
 ]);

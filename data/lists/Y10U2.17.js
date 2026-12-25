@@ -8,7 +8,7 @@ BBA.list("Y10U2.17", [
   ["différent", "different"],
   ["j'ai choisi d'étudier", "I chose to study"],
   ["tout", "all"],
-  ["organiser", "to organise;to organize;organise"],
+  ["organiser", "to organise;organise"],
   ["donner son avis", "to give one's opinion"],
   ["minuit", "midnight"],
   ["le matin", "morning"],
@@ -45,6 +45,5 @@ BBA.list("Y10U2.17", [
   ["religieux", "religious"],
   ["nouvel An", "New Year's Day"],
   ["tradition", "tradition"],
-  ["veille", "the night before;eve"],
-  ["late", "tard"]
+  ["veille", "the night before;eve"]
 ]);

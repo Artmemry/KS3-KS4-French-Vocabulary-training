@@ -6,7 +6,7 @@
    progress as long as its French stays the same. */
 BBA.list("Y10U1.8", [
   ["musique", "music"],
-  ["préféré", "favourite;preferred;favorite"],
+  ["préféré", "favourite;preferred"],
   ["écouter", "to listen;listen"],
   ["écouter de la musique", "to listen to music"],
   ["écouter le professeur", "to listen to the teacher"],

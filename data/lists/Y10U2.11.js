@@ -18,7 +18,7 @@ BBA.list("Y10U2.11", [
   ["ennuyeux", "boring;annoying"],
   ["génial", "great;awesome;amazing;brilliant"],
   ["mauvais", "bad"],
-  ["faire", "to do;to make;do"],
+  ["faire;faire de", "to do;to make;do;make;go for"],
   ["faire des expériences", "to do experiments"],
   ["faire des devoirs", "to do homework"],
   ["faire attention", "to pay attention;pay attention"],
@@ -45,12 +45,8 @@ BBA.list("Y10U2.11", [
   ["je vais", "I go;I am going;i'm going"],
   ["ça va bien", "I am good;it fits;I am well"],
   ["sortir", "to go out;exit;leave;to leave;go out;to take out;to exit"],
-  ["copain", "friend;mate"],
+  ["copain;copine", "friend;mate"],
   ["copine (f)", "friend (f);mate (f)"],
   ["prochain", "next"],
-  ["ensemble", "together"],
-  ["friend;mate", "copain;copine"],
-  ["next", "prochain"],
-  ["together", "ensemble"],
-  ["to do;make;go for", "faire;faire de + noun"]
+  ["ensemble", "together"]
 ]);

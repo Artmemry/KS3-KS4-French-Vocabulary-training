@@ -11,7 +11,7 @@ BBA.list("Y10U2.16", [
   ["j'ai choisi d'étudier", "I chose to study"],
   ["il est important de + inf", "it is important to + inf"],
   ["tout", "all"],
-  ["organiser", "to organise;to organize;organise"],
+  ["organiser", "to organise;organise"],
   ["donner son avis", "to give one's opinion"],
   ["le matin", "morning"],
   ["la nuit", "night"],
@@ -57,6 +57,5 @@ BBA.list("Y10U2.16", [
   ["tous", "everyone;all of them"],
   ["tout le monde", "everybody;everyone"],
   ["promettre", "to promise"],
-  ["réunir", "to gather;meet;reunite"],
-  ["late", "tard"]
+  ["réunir", "to gather;meet;reunite"]
 ]);

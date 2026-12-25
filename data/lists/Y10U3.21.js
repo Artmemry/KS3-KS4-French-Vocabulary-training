@@ -21,11 +21,10 @@ BBA.list("Y10U3.21", [
   ["passionnant;passionnante", "exciting;excited"],
   ["le plaisir", "the pleasure"],
   ["le mot de passe", "password"],
-  ["on doit", "we have to have to;we must"],
+  ["on doit", "we have to;we must"],
   ["éviter", "to avoid;avoid"],
   ["il faut", "it is necessary;you must"],
   ["réduire", "to reduce;reduce"],
   ["malheureusement", "unfortunately;unluckily"],
-  ["ensemble", "together"],
-  ["together", "ensemble"]
+  ["ensemble", "together"]
 ]);

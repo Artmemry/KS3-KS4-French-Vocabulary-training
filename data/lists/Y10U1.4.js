@@ -5,9 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y10U1.4", [
-  ["quand j'étais petit;quand j'étais petite;quand j'étais jeune", "when I was young;when i was little;when i was small"],
+  ["quand j'étais petit;quand j'étais petite;quand j'étais jeune;quand j'étais petit (e)", "when I was young;when i was little;when i was small"],
   ["Quand je serai adulte", "When I will be an adult"],
-  ["quand j'étais petit (e)", "when I was little"],
   ["quand j'étais petit j'aimais (e)", "When I was young I used to like;When I was younger I used to like;When I was small I used to like"],
   ["utiliser", "to use;use"],
   ["le soir", "evening"],

@@ -47,6 +47,5 @@ BBA.list("Y10U3.14", [
   ["il vaut mieux", "it is better to"],
   ["se reposer", "to rest"],
   ["mars", "March"],
-  ["pourtant", "yet;nonetheless"],
-  ["to rest", "se reposer"]
+  ["pourtant", "yet;nonetheless"]
 ]);

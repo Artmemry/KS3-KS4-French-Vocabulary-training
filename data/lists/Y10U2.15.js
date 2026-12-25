@@ -18,7 +18,5 @@ BBA.list("Y10U2.15", [
   ["partenaire", "partner"],
   ["profiter de", "to take advantage;make the most of"],
   ["se marier", "to get married"],
-  ["voudrait", "would like"],
-  ["usual", "habituel"],
-  ["usually", "d'habitude"]
+  ["voudrait", "would like"]
 ]);

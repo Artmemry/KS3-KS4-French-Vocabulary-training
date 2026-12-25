@@ -11,7 +11,7 @@ BBA.list("Y10U3.8", [
   ["un café;un cafe", "coffee;cafe;café"],
   ["du chocolat", "chocolate"],
   ["un dessert", "dessert"],
-  ["des frites", "fries;chips"],
+  ["des frites", "chips"],
   ["du fromage", "cheese"],
   ["du fruit", "fruit"],
   ["un gâteau", "cake"],
@@ -28,7 +28,6 @@ BBA.list("Y10U3.8", [
   ["délicieux", "delicious"],
   ["savoureux", "tasty"],
   ["sucré", "sweet;sugary"],
-  ["déjeuner", "lunch"],
   ["goût", "taste"],
   ["maintenant", "now"],
   ["souffrir", "to suffer;be in pain"]

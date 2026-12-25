@@ -7,7 +7,7 @@
 BBA.list("Y10U1.1", [
   ["musique", "music"],
   ["sport", "sport"],
-  ["j'adore", "I love;l love"],
+  ["j'adore", "I love"],
   ["je déteste", "I hate"],
   ["écouter de la musique", "to listen to music"],
   ["aimer", "to like;like"],

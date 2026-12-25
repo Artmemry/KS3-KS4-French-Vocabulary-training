@@ -13,7 +13,7 @@ BBA.list("Y10U4.9", [
   ["le système", "system"],
   ["juste", "fair;just"],
   ["sévère", "severe"],
-  ["le droit;droit", "right"],
+  ["le droit;droit", "right;straight"],
   ["la rentrée", "return to school"],
   ["arriver à l'heure", "to arrive on time;arrive on time"],
   ["maintenir", "to maintain"],
@@ -23,6 +23,5 @@ BBA.list("Y10U4.9", [
   ["devez", "you have to (formal);you must (formal)"],
   ["voulez", "you want (formal)"],
   ["le rendez-vous", "the appointment"],
-  ["droit", "right;straight"],
   ["auparavant", "before;formerly;previously"]
 ]);

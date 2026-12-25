@@ -8,7 +8,6 @@ BBA.list("Y10U3.10", [
   ["choisir", "to choose;choose"],
   ["le déjeuner;déjeuner", "lunch"],
   ["boire", "to drink"],
-  ["déjeuner", "lunch"],
   ["cher", "expensive;dear"],
   ["exact", "exact"],
   ["régional", "regional"],

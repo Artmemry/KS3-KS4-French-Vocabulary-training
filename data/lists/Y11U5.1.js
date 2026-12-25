@@ -51,6 +51,6 @@ BBA.list("Y11U5.1", [
   ["je vais fermer", "I am going to close;I am going to shut"],
   ["je fermerai", "I will close;I will shut"],
   ["pour rendre ma ville meilleure", "to make my town better;to make my city better"],
-  ["au centre-ville", "in the town centre;in the city centre;in the center of town;downtown"],
+  ["au centre-ville", "in the town centre;in the city centre;in the centre of town;town centre"],
   ["en ville", "in town;in the city"]
 ]);

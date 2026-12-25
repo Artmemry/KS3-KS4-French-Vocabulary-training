@@ -13,7 +13,7 @@ BBA.list("Y10UC.3", [
   ["la récréation", "break"],
   ["le cartable", "schoolbag"],
   ["le crayon", "pencil"],
-  ["la gomme", "rubber;eraser"],
+  ["la gomme", "rubber"],
   ["la peinture", "paint"],
   ["la colle;colle", "glue;gluestick"],
   ["les ciseaux", "scissors"],

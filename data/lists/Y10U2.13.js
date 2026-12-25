@@ -33,8 +33,6 @@ BBA.list("Y10U2.13", [
   ["positif", "positive"],
   ["sérieux", "serious (m)"],
   ["sympa", "nice;kind"],
-  ["correct;true", "vrai"],
   ["Je pense qu'un bon ami est quelqu'un qui est vraiment sympa et gentil.", "I think that a good friend is someone who is really nice and kind"],
-  ["Je ne suis pas très actif mais mon meilleur ami est vraiment sportif et il adore le sport.;Je ne suis pas très active mais mon meilleur ami est vraiment sportif et il adore le sport.", "I am not very active but my best friend is really sporty and he loves sport"],
-  ["generally", "généralement"]
+  ["Je ne suis pas très actif mais mon meilleur ami est vraiment sportif et il adore le sport.;Je ne suis pas très active mais mon meilleur ami est vraiment sportif et il adore le sport.", "I am not very active but my best friend is really sporty and he loves sport"]
 ]);

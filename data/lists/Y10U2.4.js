@@ -7,9 +7,9 @@
 BBA.list("Y10U2.4", [
   ["Il y a", "There are"],
   ["à l'avenir;dans le futur", "in the future"],
-  ["j'adore", "I love;l love"],
+  ["j'adore", "I love"],
   ["je déteste", "I hate"],
-  ["préféré", "favourite;preferred;favorite"],
+  ["préféré", "favourite;preferred"],
   ["avoir des connaissances", "to have knowledge"],
   ["préférer", "to prefer;prefer"],
   ["la salle de classe", "classroom"],
@@ -51,7 +51,5 @@ BBA.list("Y10U2.4", [
   ["d'habitude", "usually;normally"],
   ["au premier plan", "in the foreground"],
   ["avoir", "to have;have"],
-  ["avoir ... ans;avoir...ans", "to be ... years old;to be...years old"],
-  ["usual", "habituel"],
-  ["usually", "d'habitude"]
+  ["avoir ... ans;avoir...ans", "to be ... years old;to be...years old"]
 ]);

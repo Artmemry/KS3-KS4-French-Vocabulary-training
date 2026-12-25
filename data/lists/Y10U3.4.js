@@ -7,13 +7,13 @@
 BBA.list("Y10U3.4", [
   ["selon moi", "according to me;in my opinion"],
   ["à mon avis", "in my opinion;in my view;in my point of view"],
-  ["faire", "to do;to make;do"],
+  ["faire;faire de", "to do;to make;do;make;go for"],
   ["faire des expériences", "to do experiments"],
   ["faire des devoirs", "to do homework"],
   ["faire des efforts", "to make efforts"],
   ["donner son avis", "to give one's opinion"],
   ["exprimer une opinion", "to express an opinion"],
-  ["le cours", "the lesson;the school year;the course"],
+  ["le cours;cours;cours!", "the lesson;the school year;the course;run;run!"],
   ["vouloir", "to want"],
   ["la cour;l'aire", "playground;courtyard"],
   ["pratique", "practical;practise"],
@@ -24,10 +24,8 @@ BBA.list("Y10U3.4", [
   ["plat", "dish;course"],
   ["le courage", "courage;bravery"],
   ["vouloir dire", "to mean;to want to say"],
-  ["ran", "couru"],
-  ["to run", "courir"],
-  ["run;run!", "cours;cours!"],
-  ["to do;make;go for", "faire;faire de + noun"],
-  ["to practise", "pratiquer"],
-  ["to train", "s'entraîner"]
+  ["couru", "ran"],
+  ["courir", "to run"],
+  ["pratiquer", "to practise"],
+  ["s'entraîner", "to train"]
 ]);

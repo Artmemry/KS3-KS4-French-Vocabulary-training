@@ -27,7 +27,7 @@ BBA.list("Y10UC.5", [
   ["âgé", "old"],
   ["gay", "gay"],
   ["non-binaire", "non-binary"],
-  ["completely", "entirely"],
+  ["entièrement;complètement", "completely;entirely"],
   ["la façon", "way"],
   ["rien ne", "nothing"],
   ["sembler", "to seem"],

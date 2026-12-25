@@ -15,6 +15,5 @@ BBA.list("Y10U3.20", [
   ["les devoirs;devoirs", "homework"],
   ["malheureusement", "unfortunately;unluckily"],
   ["l'inquiétude", "worry;anxiety"],
-  ["ensemble", "together"],
-  ["together", "ensemble"]
+  ["ensemble", "together"]
 ]);

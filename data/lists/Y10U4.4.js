@@ -58,8 +58,6 @@ BBA.list("Y10U4.4", [
   ["surtout", "especially;above all"],
   ["travailleur", "hardworking (m)"],
   ["travailleuse", "hardworking (f)"],
-  ["rather", "plutôt"],
-  ["especially", "surtout"],
   ["ainsi", "so;thus"],
   ["également", "also;too;as well;equally"],
   ["cependant;pourtant;toutefois", "however"]

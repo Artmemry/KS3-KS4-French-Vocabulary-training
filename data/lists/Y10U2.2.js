@@ -6,8 +6,7 @@
    progress as long as its French stays the same. */
 BBA.list("Y10U2.2", [
   ["Après avoir", "After having"],
-  ["quand j'étais petit;quand j'étais petite;quand j'étais jeune", "when I was young;when i was little;when i was small"],
-  ["quand j'étais petit (e)", "when I was little"],
+  ["quand j'étais petit;quand j'étais petite;quand j'étais jeune;quand j'étais petit (e)", "when I was young;when i was little;when i was small"],
   ["quand j'étais petit j'aimais (e)", "When I was young I used to like;When I was younger I used to like;When I was small I used to like"],
   ["avoir des connaissances", "to have knowledge"],
   ["la couleur;couleur", "colour"],
@@ -23,7 +22,7 @@ BBA.list("Y10U2.2", [
   ["blond", "blond"],
   ["châtain;brun", "brown"],
   ["clair", "light;bright"],
-  ["court", "short"],
+  ["court", "short;she runs;he runs;it runs"],
   ["grand;grande", "big;tall;large"],
   ["gris", "grey"],
   ["long;longue", "long"],
@@ -45,6 +44,5 @@ BBA.list("Y10U2.2", [
   ["s'appeler", "to be called"],
   ["avoir", "to have;have"],
   ["avoir ... ans;avoir...ans", "to be ... years old;to be...years old"],
-  ["playground;court", "cour"],
-  ["she runs;he runs;it runs", "court"]
+  ["cour", "playground;court"]
 ]);

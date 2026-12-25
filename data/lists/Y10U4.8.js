@@ -10,7 +10,7 @@ BBA.list("Y10U4.8", [
   ["on n'a pas d'uniforme", "we don't have a uniform"],
   ["Je n'aime pas l'uniforme", "I don't like the uniform"],
   ["la jupe", "skirt"],
-  ["le pantalon", "trousers;pants"],
+  ["le pantalon", "trousers"],
   ["la chemise", "shirt"],
   ["la cravate;une cravate", "tie"],
   ["le pull;un pull", "pullover;jumper;sweater"],
@@ -29,13 +29,8 @@ BBA.list("Y10U4.8", [
   ["le portable", "mobile phone;mobile"],
   ["le voyage scolaire", "school trip"],
   ["l'ordinateur portable", "laptop"],
-  ["la porte", "door"],
+  ["la porte;porte", "door"],
   ["plutôt", "rather;instead"],
   ["surtout", "especially;above all"],
-  ["rather", "plutôt"],
-  ["especially", "surtout"],
-  ["également", "also;too;as well;equally"],
-  ["comfortable", "confortable"],
-  ["modern", "moderne"],
-  ["door", "porte (f)"]
+  ["également", "also;too;as well;equally"]
 ]);

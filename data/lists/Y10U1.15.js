@@ -5,11 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y10U1.15", [
-  ["technologie", "technology"],
+  ["technologie;la technologie", "technology;tech"],
   ["l'Internet", "internet;web"],
   ["les médias", "media"],
   ["le site", "website"],
-  ["la technologie", "technology;tech"],
   ["charger", "to load;charge"],
   ["le réseau", "network"],
   ["l'instant", "moment"],

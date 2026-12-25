@@ -16,5 +16,5 @@ BBA.list("Y10U1.13", [
   ["le roman", "the novel"],
   ["le titre", "the title"],
   ["s'intéresser à", "to be interested in"],
-  ["at;to;in;on", "à + article"]
+  ["à", "at;to;in;on"]
 ]);
