@@ -58,7 +58,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.5",
      "t": "L5 · un, deux, trois",
-     "n": 50
+     "n": 46
     },
     {
      "l": "Y7U1.6",
@@ -93,12 +93,12 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.12",
      "t": "L13 · J'ai les cheveux bruns",
-     "n": 31
+     "n": 28
     },
     {
      "l": "Y7U1.13",
      "t": "L14 · Je suis timide",
-     "n": 36
+     "n": 35
     },
     {
      "l": "Y7U1.14",
@@ -108,7 +108,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.15",
      "t": "L16 · Comment est-il?",
-     "n": 35
+     "n": 34
     },
     {
      "l": "Y7U1.16",
@@ -125,7 +125,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U2.1",
      "t": "L1",
-     "n": 32
+     "n": 30
     },
     {
      "l": "Y7U2.2",
@@ -140,12 +140,12 @@ window.BBA_INDEX = {
     {
      "l": "Y7U2.4",
      "t": "L4",
-     "n": 16
+     "n": 15
     },
     {
      "l": "Y7U2.5",
      "t": "L5",
-     "n": 12
+     "n": 11
     },
     {
      "l": "Y7U2.6",
@@ -180,7 +180,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U2.12",
      "t": "L12",
-     "n": 14
+     "n": 13
     },
     {
      "l": "Y7U2.13",
@@ -202,7 +202,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U3.1",
      "t": "L1",
-     "n": 21
+     "n": 20
     },
     {
      "l": "Y7U3.2",
@@ -262,7 +262,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U3.13",
      "t": "L13",
-     "n": 10
+     "n": 9
     },
     {
      "l": "Y7U3.14",
@@ -371,7 +371,7 @@ window.BBA_INDEX = {
     {
      "l": "Y8U4.8",
      "t": "L10 · Weather - Describe the weather",
-     "n": 12
+     "n": 11
     },
     {
      "l": "Y8U4.9",
@@ -413,7 +413,7 @@ window.BBA_INDEX = {
     {
      "l": "Y8U5.1",
      "t": "L2 · Que peut-on faire à Paris ?",
-     "n": 21
+     "n": 20
     },
     {
      "l": "Y8U5.2",
@@ -539,7 +539,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.5",
      "t": "7.1 L9 · L10 - Quelle est ta fête préférée / J'ai organisé une fête",
-     "n": 40
+     "n": 38
     },
     {
      "l": "Y9U7.6",
@@ -549,7 +549,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.7",
      "t": "7.2 L1 · L2 - Mon meilleur ami",
-     "n": 33
+     "n": 32
     },
     {
      "l": "Y9U7.8",
@@ -559,12 +559,12 @@ window.BBA_INDEX = {
     {
      "l": "Y9U7.9",
      "t": "7.2 L5 · L6 - Body parts / Accidents and injuries",
-     "n": 66
+     "n": 54
     },
     {
      "l": "Y9U7.10",
      "t": "7.2 L7 · L8 - Doctor, pharmacy, accidents",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -596,7 +596,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U8.5",
      "t": "8.1 L8 · L9 - Future / Global",
-     "n": 33
+     "n": 31
     },
     {
      "l": "Y9U8.6",
@@ -611,7 +611,7 @@ window.BBA_INDEX = {
     {
      "l": "Y9U8.8",
      "t": "8.2 L3 · L4 - Crime / Reducing problems",
-     "n": 27
+     "n": 23
     },
     {
      "l": "Y9U8.9",
@@ -633,32 +633,32 @@ window.BBA_INDEX = {
     {
      "l": "Y9U9.1",
      "t": "9.1 L1 · L2 - Internet / Pros and cons",
-     "n": 28
+     "n": 25
     },
     {
      "l": "Y9U9.2",
      "t": "9.2 L3 · U9.2-9.3 L3 & L4 - Mobile phones / Social media",
-     "n": 44
+     "n": 39
     },
     {
      "l": "Y9U9.3",
      "t": "9.4 L1 · L2 - Television / TV shows",
-     "n": 25
+     "n": 23
     },
     {
      "l": "Y9U9.4",
      "t": "9.4 L3 · L5 - Music / Concert",
-     "n": 24
+     "n": 23
     },
     {
      "l": "Y9U9.5",
      "t": "9.4 L6 · Imperfect tense (2 lessons)",
-     "n": 16
+     "n": 15
     },
     {
      "l": "Y9U9.6",
      "t": "9.5 L1 · L2 - Celebrities / Future trends",
-     "n": 54
+     "n": 51
     }
    ]
   },
@@ -712,17 +712,17 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.3",
      "t": "1.1 L3 · Describe a TV show. / Décris une émission que tu aimes.",
-     "n": 22
+     "n": 21
     },
     {
      "l": "Y10U1.4",
      "t": "1.1 L4 · How do you watch TV? / Comment regardes-tu la télé ?",
-     "n": 21
+     "n": 20
     },
     {
      "l": "Y10U1.5",
      "t": "1.1 L5 · What sort of films do you like? / Quel genre de films aimes-tu ?",
-     "n": 17
+     "n": 15
     },
     {
      "l": "Y10U1.6",
@@ -772,7 +772,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.15",
      "t": "1.3 L3 · What do you use the internet for? / Pour quoi utilises-tu Internet ?",
-     "n": 12
+     "n": 11
     },
     {
      "l": "Y10U1.16",
@@ -782,7 +782,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U1.17",
      "t": "1.3 L5 · What's the impact of social media / celebrities? / Quel est l'impact des médias sociaux / des célébrités ?",
-     "n": 13
+     "n": 12
     }
    ]
   },
@@ -799,82 +799,82 @@ window.BBA_INDEX = {
     {
      "l": "Y10U2.2",
      "t": "2.1 L2 · Describe yourself – hair, eyes and height. / Tu es comment ?",
-     "n": 42
+     "n": 40
     },
     {
      "l": "Y10U2.3",
      "t": "2.1 L3 · Who are the members of your family? People and pets. / Parle-moi de ta famille",
-     "n": 65
+     "n": 63
     },
     {
      "l": "Y10U2.4",
      "t": "2.1 L4 · Where do you live? – homes, rooms. / Où habites-tu ? C'est comment, chez toi ?",
-     "n": 49
+     "n": 47
     },
     {
      "l": "Y10U2.5",
      "t": "2.1 L5 · Describe your bedroom. / Décris ta chambre.",
-     "n": 46
+     "n": 34
     },
     {
      "l": "Y10U2.6",
      "t": "2.1 L6 · What do you do at home? / Que fais-tu chez toi ?",
-     "n": 65
+     "n": 53
     },
     {
      "l": "Y10U2.7",
      "t": "2.1 L7 · Describe a recent birthday. / Décris un anniversaire récent.",
-     "n": 79
+     "n": 78
     },
     {
      "l": "Y10U2.8",
      "t": "2.1 L8 · Photo Description – Family",
-     "n": 45
+     "n": 43
     },
     {
      "l": "Y10U2.9",
      "t": "2.2 L1 · Describe your best friend. / Décris ton / ta meilleur.e ami.e.",
-     "n": 67
+     "n": 66
     },
     {
      "l": "Y10U2.10",
      "t": "2.2 L2 · What is the importance of a good friend? / Quelle est l'importance d'un.e bon.ne ami.e ?",
-     "n": 95
+     "n": 80
     },
     {
      "l": "Y10U2.11",
      "t": "2.2 L3 · What would you like to do at the weekend with your friend(s)? / Qu'est-ce que tu voudrais faire ce week-end avec tes amis ?",
-     "n": 48
+     "n": 44
     },
     {
      "l": "Y10U2.12",
      "t": "2.3 L1 · How do you get on with your family? – adjectives / Tu t'entends bien avec ta famille ?",
-     "n": 46
+     "n": 43
     },
     {
      "l": "Y10U2.13",
      "t": "2.3 L2 · How do you get on with your family? – verbs / Tu t'entends bien avec ta famille ?",
-     "n": 32
+     "n": 30
     },
     {
      "l": "Y10U2.14",
      "t": "2.3 L3 · How do you get on with your family? – nouns / Tu t'entends bien avec ta famille ?",
-     "n": 15
+     "n": 13
     },
     {
      "l": "Y10U2.15",
      "t": "2.3 L4 · What are your future plans? – family and relationships / Quels sont tes projets pour l'avenir ?",
-     "n": 16
+     "n": 14
     },
     {
      "l": "Y10U2.16",
      "t": "2.3 L5 · Describe a wedding. / Décris un mariage.",
-     "n": 54
+     "n": 53
     },
     {
      "l": "Y10U2.17",
      "t": "2.3 L6 · Describe your favourite festival / tradition. / Décris ta fête / tradition préférée.",
-     "n": 42
+     "n": 41
     }
    ]
   },
@@ -886,32 +886,32 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.1",
      "t": "L1 · What sports do you do? Tu fais du sport?",
-     "n": 40
+     "n": 35
     },
     {
      "l": "Y10U3.2",
      "t": "L2 · Are you a member of a club? Tu fais partie d'un club ?",
-     "n": 51
+     "n": 46
     },
     {
      "l": "Y10U3.3",
      "t": "L3 · Modal verbs",
-     "n": 32
+     "n": 29
     },
     {
      "l": "Y10U3.4",
      "t": "L4 · Modal verbs: Tu veux ... ?",
-     "n": 25
+     "n": 23
     },
     {
      "l": "Y10U3.5",
      "t": "L5 · Imperfect Tense",
-     "n": 11
+     "n": 10
     },
     {
      "l": "Y10U3.6",
      "t": "L6 · What sports did you use to do when you were younger? Tu faisais du sport quand tu étais petit.e?",
-     "n": 10
+     "n": 9
     },
     {
      "l": "Y10U3.7",
@@ -921,42 +921,42 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.8",
      "t": "L8 · What do you like to eat for different meals / why? Que manges-tu pour le petit-déjeuner / le déjeuner / le dîner ?",
-     "n": 27
+     "n": 26
     },
     {
      "l": "Y10U3.9",
      "t": "L9 · Role-Play -- at the restaurant. Au restaurant",
-     "n": 39
+     "n": 38
     },
     {
      "l": "Y10U3.10",
      "t": "L10 · Role-Play -- at the restaurant. Au restaurant",
-     "n": 31
+     "n": 30
     },
     {
      "l": "Y10U3.11",
      "t": "L11 · Describe a visit to a restaurant. Décris une visite au restaurant",
-     "n": 35
+     "n": 33
     },
     {
      "l": "Y10U3.12",
      "t": "L12 · What do you do to stay healthy? Que fais-tu pour rester en forme ?",
-     "n": 35
+     "n": 32
     },
     {
      "l": "Y10U3.13",
      "t": "L13 · What can one do to stay healthy? Que peut-on faire pour rester en forme ?",
-     "n": 31
+     "n": 29
     },
     {
      "l": "Y10U3.14",
      "t": "L14 · What must one do to stay healthy? Que doit-on faire pour rester en forme ?",
-     "n": 44
+     "n": 43
     },
     {
      "l": "Y10U3.15",
      "t": "L15 · Higher only: What must one do to stay healthy? Que doit-on faire pour rester en forme ?",
-     "n": 56
+     "n": 54
     },
     {
      "l": "Y10U3.16",
@@ -976,22 +976,22 @@ window.BBA_INDEX = {
     {
      "l": "Y10U3.19",
      "t": "L19 · Describe an accident. Décris un accident",
-     "n": 68
+     "n": 66
     },
     {
      "l": "Y10U3.20",
      "t": "L20 · What are the causes of stress? Quelles sont les causes du stress ?",
-     "n": 12
+     "n": 11
     },
     {
      "l": "Y10U3.21",
      "t": "L21 · What helps mental well-being? Comment peut-on améliorer son bien-être ?",
-     "n": 23
+     "n": 22
     },
     {
      "l": "Y10U3.22",
      "t": "L22 · 21st Century society. Notre société.",
-     "n": 32
+     "n": 29
     },
     {
      "l": "Y10U3.23",
@@ -1023,12 +1023,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U4.1",
      "t": "L1 · Immediate Future Tense",
-     "n": 35
+     "n": 30
     },
     {
      "l": "Y10U4.2",
      "t": "L2 · What are your plans post-GCSE? Qu'est-ce que tu vas faire après les GCSEs ?",
-     "n": 58
+     "n": 55
     },
     {
      "l": "Y10U4.3",
@@ -1038,7 +1038,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10U4.4",
      "t": "L4 · Will you go to university? / Vas-tu aller / Iras-tu à l'université?",
-     "n": 58
+     "n": 56
     },
     {
      "l": "Y10U4.5",
@@ -1053,17 +1053,17 @@ window.BBA_INDEX = {
     {
      "l": "Y10U4.7",
      "t": "L7 · What are the pros and cons of different jobs? Quels sont les avantages et les inconvénients de differents emplois ?",
-     "n": 39
+     "n": 34
     },
     {
      "l": "Y10U4.8",
      "t": "L8 · Conditional Tense",
-     "n": 33
+     "n": 28
     },
     {
      "l": "Y10U4.9",
      "t": "L9 · Would you like to work abroad? Aimerais-tu travailler à l'étranger ?",
-     "n": 20
+     "n": 19
     },
     {
      "l": "Y10U4.10",
@@ -1115,7 +1115,7 @@ window.BBA_INDEX = {
     {
      "l": "Y10UC.6",
      "t": "Les mots courants 6",
-     "n": 30
+     "n": 29
     },
     {
      "l": "Y10UC.7",
@@ -1152,7 +1152,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U5.5",
      "t": "5.1 L5 · Past – Perfect with 'être'",
-     "n": 57
+     "n": 56
     },
     {
      "l": "Y11U5.6",
@@ -1162,27 +1162,27 @@ window.BBA_INDEX = {
     {
      "l": "Y11U5.7",
      "t": "5.2 L1 · What type of accommodation do you prefer and why?",
-     "n": 33
+     "n": 16
     },
     {
      "l": "Y11U5.8",
      "t": "5.2 L2 · Describing a hotel / campsite",
-     "n": 41
+     "n": 39
     },
     {
      "l": "Y11U5.9",
      "t": "5.2 L3 · Role Play – at the hotel / campsite (reservations, information)",
-     "n": 50
+     "n": 47
     },
     {
      "l": "Y11U5.10",
      "t": "5.2 L4 · Role Play – at the hotel / campsite (problems)",
-     "n": 38
+     "n": 35
     },
     {
      "l": "Y11U5.11",
      "t": "5.2 L5 · How did you prepare for a recent holiday?",
-     "n": 16
+     "n": 14
     }
    ]
   },
@@ -1199,7 +1199,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.2",
      "t": "L2 · What do you think of public transport?",
-     "n": 21
+     "n": 19
     },
     {
      "l": "Y11U6.3",
@@ -1209,12 +1209,12 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.4",
      "t": "L4 · Do you like shopping?",
-     "n": 23
+     "n": 11
     },
     {
      "l": "Y11U6.5",
      "t": "L6 · Role Play – in the shop / shopping centre",
-     "n": 21
+     "n": 20
     },
     {
      "l": "Y11U6.6",
@@ -1224,17 +1224,17 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.7",
      "t": "L9 · Role Play – directions in town",
-     "n": 45
+     "n": 40
     },
     {
      "l": "Y11U6.8",
      "t": "L10 · What problems are there in town. How could one improve your town?",
-     "n": 9
+     "n": 6
     },
     {
      "l": "Y11U6.9",
      "t": "L13 · What's the climate like in your region? What's your favourite season and why?",
-     "n": 22
+     "n": 21
     },
     {
      "l": "Y11U6.10",
@@ -1254,7 +1254,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.13",
      "t": "6.1 L3 · Role Play – at the train station (reservations, information)",
-     "n": 39
+     "n": 38
     },
     {
      "l": "Y11U6.14",
@@ -1271,7 +1271,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11UC.1",
      "t": "Les mots courants 1",
-     "n": 30
+     "n": 29
     },
     {
      "l": "Y11UC.2",
