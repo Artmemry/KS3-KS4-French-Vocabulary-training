@@ -28,7 +28,7 @@ BBA.list("Y11UC.4", [
   ["le sol", "the floor;ground"],
   ["la vue", "the view;view"],
   ["le Royaume-Uni;un Royaume-Uni", "the United Kingdom;United Kingdom"],
-  ["le centre;un centre", "the centre;a centre;centre;the center;a center;center"],
+  ["le centre;un centre", "the centre;a centre;centre"],
   ["j'aperçois", "I see;I am seeing;I catch sight of;I am catching sight of"],
   ["on peut", "one can;we can;you can"],
   ["il faut", "it is necessary;one must;we must;you must"],

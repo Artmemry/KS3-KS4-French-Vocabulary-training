@@ -5,13 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U6.8", [
-  ["crime (f)", "crime"],
-  ["déchets (mpl)", "waste;rubbish"],
-  ["habitant (m)", "inhabitant"],
+  ["crime (f);le crime;un crime", "crime;a crime;the crime"],
+  ["déchets (mpl);les déchets", "waste;rubbish;the waste;the rubbish"],
+  ["habitant (m);l'habitant;un habitant;l'habitante", "inhabitant;the inhabitant;an inhabitant;the resident;a resident;resident"],
   ["œuvre (f)", "work;task"],
   ["voler", "to steal;to fly"],
-  ["les déchets", "waste;rubbish;the waste;the rubbish"],
-  ["l'habitant;un habitant;l'habitante", "the inhabitant;an inhabitant;inhabitant;the resident;a resident;resident"],
-  ["le crime;un crime", "crime;a crime;the crime"],
   ["l'oeuvre;une œuvre", "the work;a work;work"]
 ]);

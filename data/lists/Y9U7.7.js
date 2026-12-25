@@ -15,7 +15,7 @@ BBA.list("Y9U7.7", [
   ["certain", "certain"],
   ["certaine", "certain"],
   ["la difficulté", "difficulty"],
-  ["l'influence", "influence"],
+  ["l'influence;influence", "influence"],
   ["le problème", "problem;issue"],
   ["gros", "big;fat"],
   ["grosse", "big;fat"],
@@ -35,7 +35,6 @@ BBA.list("Y9U7.7", [
   ["le problème social", "social problem"],
   ["application", "app"],
   ["communication", "communication"],
-  ["influence", "influence"],
   ["données", "data"],
   ["La pollution est un problème.", "Pollution is a problem"]
 ]);

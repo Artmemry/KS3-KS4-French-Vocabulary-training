@@ -9,12 +9,12 @@ BBA.list("Y7U3.12", [
   ["les vêtements", "the clothes;clothes"],
   ["s'habiller", "to get dressed;to dress"],
   ["porter", "to wear;wear;carry"],
-  ["des baskets", "trainers;sneakers"],
+  ["des baskets", "trainers"],
   ["des chaussettes", "socks"],
   ["des chaussures", "shoes"],
   ["une chemise", "a shirt;shirt"],
   ["une cravate", "a tie;tie"],
   ["une jupe", "a skirt;skirt"],
-  ["un pantalon", "the trousers;the pants;a pair of trousers;trousers;pants"],
+  ["un pantalon", "the trousers;a pair of trousers;trousers"],
   ["un pull", "a jumper;a sweater;jumper;sweater;pullover"]
 ]);

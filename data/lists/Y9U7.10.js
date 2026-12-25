@@ -13,13 +13,12 @@ BBA.list("Y9U7.10", [
   ["le médicament", "medicine;medication"],
   ["la pharmacie", "pharmacy"],
   ["le rendez-vous", "appointment"],
-  ["le virus", "virus"],
+  ["le virus;virus", "virus"],
   ["qu'est-ce qui ne va pas?", "what's wrong?;what is wrong?"],
   ["l'accident", "accident"],
   ["directement", "directly"],
   ["tomber", "to fall;fall;to fall down"],
   ["tombé", "fallen"],
   ["qu'est-ce qui s'est passé?", "what happened?"],
-  ["il s'est cassé", "he broke;he hurt"],
-  ["virus", "virus"]
+  ["il s'est cassé", "he broke;he hurt"]
 ]);

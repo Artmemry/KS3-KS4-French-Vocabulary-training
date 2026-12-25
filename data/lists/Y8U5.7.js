@@ -16,7 +16,7 @@ BBA.list("Y8U5.7", [
   ["le retour", "return"],
   ["la route", "route;road"],
   ["je manque", "I miss"],
-  ["les frites", "chips;fries"],
+  ["les frites", "chips"],
   ["le gâteau", "cake"],
   ["la glace", "ice cream"],
   ["les légumes", "vegetables"],

@@ -15,8 +15,7 @@ BBA.list("Y7U2.12", [
   ["Je vais au centre commercial avec mon frère", "I go to the shopping centre with my brother"],
   ["rencontrer", "to meet;meet"],
   ["avec", "with"],
-  ["ami;amie", "friend"],
+  ["ami;amie;l'ami;un ami;l'amie;une amie", "friend;the friend m;the friend f;a friend m;a friend f"],
   ["Le weekend j'adore aller au centre commercial avec mon ami qui s'appelle Gabriel", "At the weekend I love going to the shopping centre with my friend called Gabriel"],
-  ["Aussi j'aime jouer dans le jardin avec mon petit frère", "Also I like playing in the garden with my little brother"],
-  ["l'ami;un ami;l'amie;une amie", "the friend m;the friend f;a friend m;a friend f;friend"]
+  ["Aussi j'aime jouer dans le jardin avec mon petit frère", "Also I like playing in the garden with my little brother"]
 ]);

@@ -15,6 +15,5 @@ BBA.list("Y8U4.8", [
   ["la neige", "snow"],
   ["froid", "cold"],
   ["chaud", "hot;warm"],
-  ["le ciel", "sky"],
-  ["French", "English"]
+  ["le ciel", "sky"]
 ]);

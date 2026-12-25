@@ -5,11 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U6.9", [
-  ["le pire", "the worst;worst"],
+  ["le pire;pire", "the worst;worst;worse"],
   ["pire que", "worse than"],
   ["tellement;tant", "so;so much"],
   ["gros;grosse", "big;large"],
-  ["pire", "worse"],
   ["la honte;une honte", "the shame;a shame;shame"],
   ["cela signifie", "it means"],
   ["climatique", "climatic;climate"],

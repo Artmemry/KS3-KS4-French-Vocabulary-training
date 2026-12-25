@@ -16,7 +16,7 @@ BBA.list("Y11U5.4", [
   ["j'ai fait", "I did;i have done"],
   ["j'ai plaint", "I pitied;I have pitied"],
   ["j'ai pris", "I took;I have taken"],
-  ["j'ai reconnu", "I recognised;I have recognised;I recognized;I have recognized"],
+  ["j'ai reconnu", "I recognised;I have recognised"],
   ["j'ai traduit", "I translated;I have translated"],
   ["je suis allé", "I went;I have gone"],
   ["je suis arrivé", "I arrived;I have arrived"],

@@ -5,16 +5,16 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y8U4.10", [
-  ["les films d'horreur", "horror movies;horror films"],
-  ["les films d'action", "action movies;action films"],
-  ["les films d'amour", "romantic movies;romantic films"],
+  ["les films d'horreur", "horror films"],
+  ["les films d'action", "action films"],
+  ["les films d'amour", "romantic films"],
   ["les comédies", "comedies"],
   ["je suis fan", "I am a fan of"],
-  ["les films fantastiques", "fantasy movies;fantastic movies;fantasy films;fantastic films"],
-  ["les films de science-fiction", "science fiction films;science fiction movies"],
-  ["les films d'aventure", "adventure movies;adventure films"],
+  ["les films fantastiques", "fantasy films;fantastic films"],
+  ["les films de science-fiction", "science fiction films"],
+  ["les films d'aventure", "adventure films"],
   ["les dessins animés", "cartoons;animated films"],
-  ["les films d'art martiaux", "martial arts movies;martial art films"],
+  ["les films d'art martiaux", "martial arts films;martial art films"],
   ["zéro", "zero;0"],
   ["un", "one"],
   ["deux", "two"],

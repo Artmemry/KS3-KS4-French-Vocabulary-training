@@ -6,7 +6,7 @@
    progress as long as its French stays the same. */
 BBA.list("Y11U6.1", [
   ["commun", "common"],
-  ["avion", "plane;aeroplane;airplane"],
+  ["avion", "plane;aeroplane"],
   ["bateau", "boat"],
   ["métro", "underground;tube;metro"],
   ["train", "train"],

@@ -8,7 +8,6 @@ BBA.list("Y7U3.1", [
   ["francophone", "French-speaking;French speaking"],
   ["la francophonie", "French-speaking world;french speaking world;french speaking country"],
   ["la langue", "language"],
-  ["French", "English"],
   ["écouter de la musique", "to listen to music"],
   ["le théâtre;théâtre", "theatre"],
   ["l'anglais", "English"],

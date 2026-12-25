@@ -7,7 +7,7 @@
 BBA.list("Y8U4.9", [
   ["la saison", "season"],
   ["l'été", "summer"],
-  ["l'automne", "autumn;fall"],
+  ["l'automne", "autumn"],
   ["l'hiver", "winter"],
   ["le printemps", "spring"],
   ["différent", "different"],

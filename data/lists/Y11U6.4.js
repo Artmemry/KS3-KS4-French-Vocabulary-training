@@ -5,27 +5,15 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U6.4", [
-  ["boîte", "box"],
-  ["marque", "brand"],
-  ["poche", "pocket"],
-  ["robe", "dress"],
-  ["cette", "this (f)"],
-  ["courses", "shopping;errands"],
-  ["vente", "sale"],
-  ["achat", "purchase"],
-  ["liste", "list"],
-  ["offre", "offer"],
-  ["plastique", "plastic"],
-  ["une robe", "a dress"],
-  ["un achat (m)", "purchase"],
-  ["une boîte (f)", "box"],
-  ["des courses (pl)", "shopping"],
-  ["une liste (f)", "list"],
-  ["une marque (f)", "brand;mark"],
-  ["une offre (f)", "offer"],
-  ["le plastique (m)", "plastic"],
-  ["une poche (f)", "pocket"],
-  ["une robe (f)", "dress"],
-  ["une vente (f)", "sale"],
-  ["cette (f)", "this (f);that (f)"]
+  ["boîte;une boîte (f)", "box"],
+  ["marque;une marque (f)", "brand;mark"],
+  ["poche;une poche (f)", "pocket"],
+  ["robe;une robe;une robe (f)", "dress;a dress"],
+  ["cette;cette (f)", "this (f);that (f)"],
+  ["courses;des courses (pl)", "shopping;errands"],
+  ["vente;une vente (f)", "sale"],
+  ["achat;un achat (m)", "purchase"],
+  ["liste;une liste (f)", "list"],
+  ["offre;une offre (f)", "offer"],
+  ["plastique;le plastique (m)", "plastic"]
 ]);

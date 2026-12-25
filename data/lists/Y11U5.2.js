@@ -55,6 +55,6 @@ BBA.list("Y11U5.2", [
   ["dans ma ville", "in my town;in my city"],
   ["pour rendre ma ville meilleure", "to make my town better;to make my city better"],
   ["le problème principal", "the main problem"],
-  ["au centre-ville", "in the town centre;in the city centre;in the center of town;downtown"],
+  ["au centre-ville", "in the town centre;in the city centre;in the centre of town;town centre"],
   ["en ville", "in town;in the city"]
 ]);

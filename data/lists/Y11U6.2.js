@@ -22,8 +22,6 @@ BBA.list("Y11U6.2", [
   ["descendre", "to go down"],
   ["manquer", "to miss;to lack;miss"],
   ["s'asseoir", "to sit;to sit down"],
-  ["il manque...", "...is missing"],
-  ["manque (m)", "lack"],
-  ["il manque", "... is missing"],
-  ["le manque;un manque", "the lack;a lack;lack;the shortage;a shortage;shortage"]
+  ["il manque...;il manque", "...is missing;... is missing"],
+  ["manque (m);le manque;un manque", "lack;the lack;a lack;the shortage;a shortage;shortage"]
 ]);

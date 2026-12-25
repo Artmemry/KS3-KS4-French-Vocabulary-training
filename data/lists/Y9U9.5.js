@@ -8,7 +8,7 @@ BBA.list("Y9U9.5", [
   ["le jazz", "jazz;jazz music"],
   ["la musique électronique", "electronic"],
   ["la folk", "folk (music)"],
-  ["le loisir", "leisure"],
+  ["le loisir;loisir", "leisure;leisure activity;hobby"],
   ["le plaisir", "pleasure"],
   ["vieux", "old"],
   ["vieil", "old (m before vowel)"],
@@ -19,6 +19,5 @@ BBA.list("Y9U9.5", [
   ["mais", "but"],
   ["maintenant", "now"],
   ["dans le passé", "in the past"],
-  ["loisir", "leisure;leisure activity;hobby"],
   ["virtuel", "virtual"]
 ]);

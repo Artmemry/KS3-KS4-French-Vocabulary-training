@@ -14,7 +14,7 @@ BBA.list("Y7U3.9", [
   ["le cahier;un cahier", "the exercise book;the notebook;an exercise book;a notebook;exercise book;notebook"],
   ["la règle;une règle", "the ruler;a ruler;ruler"],
   ["le crayon;un crayon", "the pencil;a pencil;pencil"],
-  ["la gomme;une gomme", "the rubber;the eraser;a rubber;an eraser;rubber;eraser"],
+  ["la gomme;une gomme", "the rubber;a rubber;rubber"],
   ["le taille-crayon;un taille-crayon", "the pencil sharpener;a pencil sharpener;pencil sharpener"],
   ["la trousse;une trousse", "the pencil case;a pencil case;pencil case"],
   ["mon sac;ma trousse", "my bag;my pencil case"]

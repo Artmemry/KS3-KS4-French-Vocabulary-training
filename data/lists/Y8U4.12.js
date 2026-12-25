@@ -27,7 +27,7 @@ BBA.list("Y8U4.12", [
   ["la chemise", "shirt"],
   ["la cravate", "tie"],
   ["la jupe", "skirt"],
-  ["le pantalon", "trousers;pants"],
+  ["le pantalon", "trousers"],
   ["le sac", "bag"],
   ["le livre", "book"],
   ["le stylo", "pen"]

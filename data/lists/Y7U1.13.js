@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y7U1.13", [
-  ["ma mère s'appelle", "my mom is called;my mom's name is;my mother is called;my mother's name is"],
+  ["ma mère s'appelle", "my mum is called;my mum's name is;my mother is called;my mother's name is"],
   ["mon père s'appelle", "my dad is called;my father is called;my dad's name is;my father's name is"],
   ["mon demi-frère", "my half-brother;my stepbrother"],
   ["mon grand-père", "my grandfather;my grandad"],
@@ -22,7 +22,7 @@ BBA.list("Y7U1.13", [
   ["un demi-frère", "a half-brother;a stepbrother"],
   ["une demi-sœur", "a half-sister;a stepsister"],
   ["la famille;famille", "family"],
-  ["une personne", "a person;person;one person"],
+  ["une personne;la personne", "a person;person;one person;the person"],
   ["la mère;mère", "mother;mum"],
   ["le père;un père;père", "father;dad"],
   ["la grand-mère;grand-mère", "grandmother;nana;grand-mother;grandma;grandmum"],
@@ -39,6 +39,5 @@ BBA.list("Y7U1.13", [
   ["mon père est", "my father is;my dad is"],
   ["Dans ma chambre il y a une table blanche mais je n'ai pas de télévision", "In my room there is a white table but I don't have a television"],
   ["manger en famille", "to eat with family"],
-  ["nous aimons manger le dîner en famille parce que c'est amusant", "we like eating dinner as a family because it's fun"],
-  ["la personne;une personne", "the person;a person;person"]
+  ["nous aimons manger le dîner en famille parce que c'est amusant", "we like eating dinner as a family because it's fun"]
 ]);

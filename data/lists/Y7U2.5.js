@@ -13,7 +13,6 @@ BBA.list("Y7U2.5", [
   ["Les murs sont blancs et la porte est bleue", "The walls are white and the door is blue"],
   ["Dans ma chambre il y a une table blanche mais je n'ai pas de télévision", "In my room there is a white table but I don't have a television"],
   ["Mon lit est devant la fenêtre", "My bed is in front of the window"],
-  ["they are under the window", "I have two tables"],
   ["La télévision est sur la table", "The television is on the table"],
   ["Je n'aime pas ma chambre car je n'ai pas de télévision", "I don't like my room because I don't have a television"],
   ["jouer à la console", "to play on the console"]

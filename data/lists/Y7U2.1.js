@@ -7,15 +7,14 @@
 BBA.list("Y7U2.1", [
   ["la francophonie", "French-speaking world;french speaking world;french speaking country"],
   ["mon pays", "my country"],
-  ["l'Europe", "Europe"],
+  ["l'Europe;Europe", "Europe"],
   ["Angleterre", "England;uk"],
-  ["la ville", "town;city"],
+  ["la ville;ville", "town;city"],
   ["nord", "north"],
   ["ouest", "west"],
   ["sud", "south"],
   ["centre", "centre"],
   ["où ?", "where?"],
-  ["Europe", "Europe"],
   ["la capitale;capitale", "capital"],
   ["nord-est", "northeast;north-east"],
   ["sud-ouest", "south-west"],
@@ -33,8 +32,7 @@ BBA.list("Y7U2.1", [
   ["Le weekend j'adore aller au centre commercial avec mon ami qui s'appelle Gabriel", "At the weekend I love going to the shopping centre with my friend called Gabriel"],
   ["Nous allons au centre commercial en bus car c'est très pratique", "We go to the shopping centre by bus because it's very practical"],
   ["la campagne", "countryside;country side"],
-  ["ville", "town;city"],
   ["C'est une grande ville", "It's a big city"],
   ["Chamonix est une ville à la montagne dans le sud-est de la France", "Chamonix is a town in the mountains in the southeast of France"],
-  ["au centre", "in the centre;in the center;in the middle"]
+  ["au centre", "in the centre;in the middle"]
 ]);

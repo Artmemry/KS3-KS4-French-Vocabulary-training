@@ -16,7 +16,7 @@ BBA.list("Y8U5.1", [
   ["la pâtisserie", "cake shop;pastry shop"],
   ["la place", "square;town square"],
   ["la police", "police"],
-  ["la tour", "tower"],
+  ["la tour;le tour", "tower;tour"],
   ["la tour Eiffel", "Eiffel Tower"],
   ["à l'étranger", "abroad"],
   ["l'Amérique", "America"],
@@ -24,6 +24,5 @@ BBA.list("Y8U5.1", [
   ["européen", "European"],
   ["le festival", "festival"],
   ["le souvenir", "souvenir;memory"],
-  ["le tour", "tour"],
   ["le tour de France", "Tour de France"]
 ]);

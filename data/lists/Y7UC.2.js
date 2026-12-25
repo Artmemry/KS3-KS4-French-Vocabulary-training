@@ -20,7 +20,7 @@ BBA.list("Y7UC.2", [
   ["mal", "badly;not well"],
   ["l'activité", "activity"],
   ["apprendre", "learn;to learn"],
-  ["on écrit", "we learn"],
+  ["on écrit", "we write"],
   ["il", "he"],
   ["elle", "she"],
   ["nous", "we"],

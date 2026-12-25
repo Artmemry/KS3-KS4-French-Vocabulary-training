@@ -14,7 +14,6 @@ BBA.list("Y7U2.4", [
   ["le jardin;jardin", "garden;yard"],
   ["les toilettes", "toilet;toilets"],
   ["au premier étage;premier étage", "on the first floor"],
-  ["but there is no garden", "There is a beautiful kitchen and three bedrooms"],
   ["J'adore ma chambre parce que mon lit est confortable", "I love my room because my bed is comfortable"],
   ["Je n'aime pas ma chambre car je n'ai pas de télévision", "I don't like my room because I don't have a television"],
   ["J'aime préparer le dîner dans la cuisine avec ma sœur parce que c'est amusant", "I like preparing dinner in the kitchen with my sister because it's fun"],

@@ -5,10 +5,9 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U6.13", [
-  ["le pire", "the worst;worst"],
+  ["le pire;pire", "the worst;worst;worse"],
   ["pire que", "worse than"],
   ["gros;grosse", "big;large"],
-  ["pire", "worse"],
   ["grave", "serious"],
   ["le dommage;un dommage", "the damage;a damage;damage;the harm;a harm;harm"],
   ["la honte;une honte", "the shame;a shame;shame"],

@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U5.5", [
-  ["arrivée (f)", "arrival"],
+  ["arrivée (f);l'arrivée", "arrival;the arrival"],
   ["D'un côté;D'une part", "on the one hand"],
   ["d'un autre côté;d'autre part", "on the other hand"],
   ["partout", "everywhere"],
@@ -20,10 +20,9 @@ BBA.list("Y11U5.5", [
   ["rentrer", "to go back in;return"],
   ["retourner", "to return;come back"],
   ["revenir", "to come back;return;to return;come back"],
-  ["l'arrivée", "the arrival;arrival"],
   ["je montre", "I show;I am showing"],
   ["j'ai pris", "I took;I have taken"],
-  ["j'ai reconnu", "I recognised;I have recognised;I recognized;I have recognized"],
+  ["j'ai reconnu", "I recognised;I have recognised"],
   ["j'ai traduit", "I translated;I have translated"],
   ["je suis allé", "I went;I have gone"],
   ["je suis arrivé", "I arrived;I have arrived"],

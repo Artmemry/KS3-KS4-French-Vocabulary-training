@@ -6,7 +6,7 @@
    progress as long as its French stays the same. */
 BBA.list("Y8U4.2", [
   ["le basket", "basketball"],
-  ["le foot", "football;soccer"],
-  ["le football", "football;soccer"],
+  ["le foot", "football"],
+  ["le football", "football"],
   ["le handball", "handball"]
 ]);

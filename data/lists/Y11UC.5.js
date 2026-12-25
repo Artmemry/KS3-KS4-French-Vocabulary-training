@@ -21,7 +21,7 @@ BBA.list("Y11UC.5", [
   ["voici", "here is;here are;here;here it is"],
   ["il aperçoit", "he sees;he is seeing;he catches sight of;he is catching sight of"],
   ["elle aperçoit", "she sees;she is seeing;she catches sight of;she is catching sight of"],
-  ["je reconnais", "I recognise;I am recognising;I recognize;I am recognizing"],
+  ["je reconnais", "I recognise;I am recognising"],
   ["ensuite", "then;next;afterwards"],
   ["puis", "then;next"],
   ["après", "after;afterwards"],

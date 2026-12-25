@@ -10,7 +10,7 @@ BBA.list("Y7U1.3", [
   ["Je m'appelle ...", "My name is ..."],
   ["il s'appelle", "he is called;His name is"],
   ["elle s'appelle", "she is called;her name is"],
-  ["ma mère s'appelle", "my mom is called;my mom's name is;my mother is called;my mother's name is"],
+  ["ma mère s'appelle", "my mum is called;my mum's name is;my mother is called;my mother's name is"],
   ["mon père s'appelle", "my dad is called;my father is called;my dad's name is;my father's name is"],
   ["ma soeur s'appelle", "my sister is called;my sister's name is"],
   ["mon frère s'appelle", "my brother's name is;my brother is called"],
