@@ -68,7 +68,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.7",
      "t": "L7 · les nombres et les mois",
-     "n": 3
+     "n": 26
     },
     {
      "l": "Y7U1.8",
@@ -78,7 +78,7 @@ window.BBA_INDEX = {
     {
      "l": "Y7U1.9",
      "t": "L9 · Je parle",
-     "n": 4
+     "n": 14
     },
     {
      "l": "Y7U1.10",
@@ -124,73 +124,73 @@ window.BBA_INDEX = {
    "lessons": [
     {
      "l": "Y7U2.1",
-     "t": "L1",
+     "t": "L1 · Compass points / C'est où ?",
      "n": 30
     },
     {
      "l": "Y7U2.2",
-     "t": "L2",
+     "t": "L2 · Where you live (places)",
      "n": 11
     },
     {
      "l": "Y7U2.3",
-     "t": "L3",
+     "t": "L3 · Where you live (buildings)",
      "n": 10
     },
     {
      "l": "Y7U2.4",
-     "t": "L4",
+     "t": "L4 · Your home / Chez toi",
      "n": 15
     },
     {
      "l": "Y7U2.5",
-     "t": "L5",
+     "t": "L5 · Your bedroom",
      "n": 11
     },
     {
      "l": "Y7U2.6",
-     "t": "L6",
+     "t": "L6 · Prepositions / Où est ?",
      "n": 6
     },
     {
      "l": "Y7U2.7",
-     "t": "L7",
+     "t": "L7 · Opinions about your room",
      "n": 19
     },
     {
      "l": "Y7U2.8",
-     "t": "L8",
+     "t": "L8 · What you like to do at home",
      "n": 9
     },
     {
      "l": "Y7U2.9",
-     "t": "L9",
+     "t": "L9 · How you travel / transport",
      "n": 14
     },
     {
      "l": "Y7U2.10",
-     "t": "L10",
+     "t": "L10 · Transport preferences",
      "n": 14
     },
     {
      "l": "Y7U2.11",
-     "t": "L11",
+     "t": "L11 · Places in town",
      "n": 12
     },
     {
      "l": "Y7U2.12",
-     "t": "L12",
+     "t": "L12 · The weekend",
      "n": 13
     },
     {
      "l": "Y7U2.13",
-     "t": "L13",
+     "t": "L13 · In town / what you can do",
      "n": 7
     },
     {
      "l": "Y7U2.14",
-     "t": "L14",
-     "n": 2
+     "t": "L14 · Directions",
+     "n": 12
     }
    ]
   },
@@ -201,72 +201,72 @@ window.BBA_INDEX = {
    "lessons": [
     {
      "l": "Y7U3.1",
-     "t": "L1",
+     "t": "L1 · School subjects",
      "n": 20
     },
     {
      "l": "Y7U3.2",
-     "t": "L2",
+     "t": "L2 · Opinions about subjects",
      "n": 12
     },
     {
      "l": "Y7U3.3",
-     "t": "L3",
+     "t": "L3 · Favourite teacher",
      "n": 8
     },
     {
      "l": "Y7U3.4",
-     "t": "L4",
+     "t": "L4 · Time / Quelle heure est-il ?",
      "n": 10
     },
     {
      "l": "Y7U3.5",
-     "t": "L5",
+     "t": "L5 · School timings",
      "n": 9
     },
     {
      "l": "Y7U3.6",
-     "t": "L6",
+     "t": "L6 · Parts of the school day",
      "n": 11
     },
     {
      "l": "Y7U3.7",
-     "t": "L7",
+     "t": "L7 · Days of the week / timetable",
      "n": 12
     },
     {
      "l": "Y7U3.8",
-     "t": "L8",
+     "t": "L8 · Opinions about the school day",
      "n": 8
     },
     {
      "l": "Y7U3.9",
-     "t": "L9",
+     "t": "L9 · School equipment",
      "n": 13
     },
     {
      "l": "Y7U3.10",
-     "t": "L10",
+     "t": "L10 · In-class activities",
      "n": 6
     },
     {
      "l": "Y7U3.11",
-     "t": "L11",
+     "t": "L11 · School facilities & clubs",
      "n": 16
     },
     {
      "l": "Y7U3.12",
-     "t": "L12",
+     "t": "L12 · School uniform",
      "n": 12
     },
     {
      "l": "Y7U3.13",
-     "t": "L13",
+     "t": "L13 · Describe a photo",
      "n": 9
     },
     {
      "l": "Y7U3.14",
-     "t": "L14",
+     "t": "L14 · School rules",
      "n": 19
     }
    ]
@@ -341,7 +341,7 @@ window.BBA_INDEX = {
     {
      "l": "Y8U4.2",
      "t": "L2 · Role Models - What activities do you do in the evening? — Role Models",
-     "n": 4
+     "n": 18
     },
     {
      "l": "Y8U4.3",
@@ -366,7 +366,7 @@ window.BBA_INDEX = {
     {
      "l": "Y8U4.7",
      "t": "L9 · Sports and Hobbies - What do you need to do with your free time (devoir)?",
-     "n": 4
+     "n": 13
     },
     {
      "l": "Y8U4.8",
@@ -1073,12 +1073,12 @@ window.BBA_INDEX = {
     {
      "l": "Y10U4.11",
      "t": "L11 · What did you do yesterday at break/lunch/clubs? Describe a school trip you've been on. Qu'est-ce que tu as fait hier à midi / au club de ... ? Décris une visite scolaire que tu as faite.",
-     "n": 2
+     "n": 21
     },
     {
      "l": "Y10U4.12",
      "t": "L12 · Tell me about your primary school. Parle-moi de ton école primaire",
-     "n": 2
+     "n": 22
     }
    ]
   },
@@ -1204,7 +1204,7 @@ window.BBA_INDEX = {
     {
      "l": "Y11U6.3",
      "t": "L3 · Role Play – at the train station (reservations, information)",
-     "n": 4
+     "n": 22
     },
     {
      "l": "Y11U6.4",
