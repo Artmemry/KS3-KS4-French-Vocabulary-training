@@ -14,7 +14,7 @@ BBA.list("Y11UC.9", [
   ["dans le monde", "in the world"],
   ["à l'échelle mondiale", "on a global scale;on a world scale"],
   ["la guerre;une guerre", "the war;a war;war"],
-  ["la faim;une faim", "hunger;a hunger"],
+  ["la faim", "hunger"],
   ["la pauvreté;une pauvreté", "poverty;a poverty"],
   ["la déforestation;une déforestation", "deforestation;a deforestation"],
   ["la surpopulation;une surpopulation", "overpopulation;an overpopulation"],

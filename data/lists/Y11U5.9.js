@@ -13,7 +13,7 @@ BBA.list("Y11U5.9", [
   ["arrivée (f);l'arrivée", "arrival;the arrival"],
   ["départ (m)", "departure"],
   ["passeport (m)", "passport"],
-  ["renseignement (m);un renseignement;le renseignement", "piece of information;a piece of information;the information;an information;information;the piece of information"],
+  ["renseignement (m);le renseignement", "piece of information;a piece of information;the information;information;the piece of information"],
   ["accueillir", "to welcome;welcome"],
   ["chercher", "to look for;to search;to search for;to look"],
   ["demander à quelqu'un de", "to ask someone to"],

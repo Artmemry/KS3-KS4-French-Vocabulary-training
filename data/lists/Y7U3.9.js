@@ -1,4 +1,4 @@
-/* Y7U3.9 — L9
+/* Y7U3.9 — L9 · School equipment
    Year 7 · Unité 3 — Mon collège — my school
    One pair per line: ["French", "English"]. Separate interchangeable
    forms with a semicolon — "le garçon;un garçon" / "the boy;a boy;boy".

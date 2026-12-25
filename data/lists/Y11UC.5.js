@@ -29,7 +29,7 @@ BBA.list("Y11UC.5", [
   ["pour finir", "to finish;finally"],
   ["finalement", "finally;in the end"],
   ["le meilleur", "the best"],
-  ["la meilleure", "the best f"],
+  ["la meilleure", "the best"],
   ["la vue;une vue", "the view;a view;view"],
   ["le sol;un sol", "the ground;a ground;ground;the floor;a floor;floor"],
   ["je loue", "I rent;I am renting;I hire;I am hiring"],

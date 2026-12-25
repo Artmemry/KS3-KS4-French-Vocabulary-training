@@ -1,4 +1,4 @@
-/* Y7U3.11 — L11
+/* Y7U3.11 — L11 · School facilities & clubs
    Year 7 · Unité 3 — Mon collège — my school
    One pair per line: ["French", "English"]. Separate interchangeable
    forms with a semicolon — "le garçon;un garçon" / "the boy;a boy;boy".
@@ -10,7 +10,7 @@ BBA.list("Y7U3.11", [
   ["la classe;une classe", "the class;the lesson;a class;a lesson;class;lesson"],
   ["scolaire", "school;scholastic"],
   ["la journée scolaire;une journée scolaire", "the school day;a school day;school day"],
-  ["l'élève;un élève;une élève", "the pupil m;the pupil f;the student m;the student f;a pupil m;a pupil f;pupil;student"],
+  ["l'élève;un élève;une élève", "the pupil;the student;a pupil;pupil;student"],
   ["le membre;un membre", "the member;a member;member"],
   ["trouver", "to find;to think"],
   ["la cour;une cour", "the playground;the yard;the courtyard;a playground;a yard;playground;yard;courtyard"],

@@ -8,5 +8,19 @@ BBA.list("Y8U4.2", [
   ["le basket", "basketball"],
   ["le foot", "football"],
   ["le football", "football"],
-  ["le handball", "handball"]
+  ["le handball", "handball"],
+  ["aimer", "to like;like"],
+  ["adorer", "to love"],
+  ["détester", "to hate;to detest;detest"],
+  ["préférer", "to prefer;prefer"],
+  ["préparer le dîner", "to prepare dinner;prepare dinner;to prepare the dinner"],
+  ["regarder la télé", "to watch television;to watch the tv;watch TV;to watch TV"],
+  ["écouter de la musique", "to listen to music"],
+  ["jouer à la console", "to play on the console"],
+  ["faire les devoirs", "to do homework;to do the homework"],
+  ["le soir", "evening"],
+  ["regarder", "to look;to watch;watch;to look at;look"],
+  ["le tennis", "tennis"],
+  ["le sport", "sport;pe"],
+  ["je joue", "I play"]
 ]);

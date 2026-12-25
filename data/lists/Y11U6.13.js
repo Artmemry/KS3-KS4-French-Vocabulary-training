@@ -38,7 +38,7 @@ BBA.list("Y11U6.13", [
   ["il existe", "there exists;there exist"],
   ["le plus grave situation", "the most serious situation"],
   ["la plus grave défi", "the most serious challenge"],
-  ["la pire", "the worst f"],
+  ["la pire", "the worst"],
   ["le réchauffement climatique", "climate warming;global warming"],
   ["je vais protéger", "I am going to protect"],
   ["je protégerai", "I will protect"],

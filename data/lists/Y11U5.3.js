@@ -26,7 +26,7 @@ BBA.list("Y11U5.3", [
   ["public", "public"],
   ["la direction;une direction", "the direction;a direction;direction"],
   ["le touriste;un touriste", "the tourist;a tourist;tourist"],
-  ["la touriste;une touriste", "the tourist f;a tourist f;tourist f"],
+  ["la touriste;une touriste", "the tourist;a tourist;tourist f"],
   ["je signe", "I sign;I am signing"],
   ["il signe", "he signs;he is signing"],
   ["elle signe", "she signs;she is signing"],

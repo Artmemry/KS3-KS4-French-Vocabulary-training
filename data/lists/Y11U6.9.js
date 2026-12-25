@@ -20,10 +20,10 @@ BBA.list("Y11U6.9", [
   ["la destruction;une destruction", "the destruction;a destruction;destruction"],
   ["l'effet;un effet", "the effect;an effect;effect"],
   ["l'environnement;un environnement", "the environment;an environment;environment"],
-  ["la pollution;une pollution", "pollution;a pollution"],
+  ["la pollution", "pollution"],
   ["la conséquence;une conséquence", "the consequence;a consequence;consequence"],
   ["grosse", "big f;large f"],
   ["je signifie", "I mean;I am meaning;I signify;I am signifying"],
-  ["la pire", "the worst f"],
+  ["la pire", "the worst"],
   ["le réchauffement climatique", "climate warming;global warming"]
 ]);

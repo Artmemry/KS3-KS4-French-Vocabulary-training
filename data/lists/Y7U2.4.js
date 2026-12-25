@@ -1,4 +1,4 @@
-/* Y7U2.4 — L4
+/* Y7U2.4 — L4 · Your home / Chez toi
    Year 7 · Unité 2 — Ma maison et ma ville — my home and town
    One pair per line: ["French", "English"]. Separate interchangeable
    forms with a semicolon — "le garçon;un garçon" / "the boy;a boy;boy".

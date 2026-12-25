@@ -14,7 +14,7 @@ BBA.list("Y11U5.6", [
   ["haut", "high;tall"],
   ["certain", "certain"],
   ["énorme", "enormous;huge;large"],
-  ["le tourisme;un tourisme", "tourism;a tourism"],
+  ["le tourisme", "tourism"],
   ["je prends", "I take;I am taking"],
   ["il prend", "he takes;he is taking"],
   ["elle prend", "she takes;she is taking"],

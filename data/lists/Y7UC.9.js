@@ -14,7 +14,7 @@ BBA.list("Y7UC.9", [
   ["en haut", "at the top;up"],
   ["en bas", "at the bottom;down"],
   ["sur", "on;on top of"],
-  ["l'étudiant;un étudiant;l'étudiante;une étudiante", "the student m;the student f;a student m;a student f;student"],
+  ["l'étudiant;un étudiant;l'étudiante;une étudiante", "the student;a student;student"],
   ["assis;assise", "seated;sitting"],
   ["debout", "standing"],
   ["probablement", "probably"],
