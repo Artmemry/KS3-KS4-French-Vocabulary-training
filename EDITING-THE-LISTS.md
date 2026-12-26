@@ -34,6 +34,16 @@ inserting a word at the top does not disturb anything below it. Changing a
 word's English keeps its history; changing its French starts it afresh,
 which is right, because it is then a different word.
 
+## Accepting more English answers
+
+When a good answer is refused, there is no need to touch the lists. Open
+`data/synonyms.js` and look for the part called `fr`:
+
+    "le cahier": "book ; jotter",
+
+French word on the left, every other English answer on the right, separated
+by a semicolon. It then counts in every list that contains the word.
+
 ## Adding a whole new list
 
 Two steps. Add `data/lists/<id>.js` in the format above, then add one line to
