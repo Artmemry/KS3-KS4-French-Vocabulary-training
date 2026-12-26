@@ -17,7 +17,7 @@ BBA.list("Y11U6.14", [
   ["durable", "sustainable;lasting"],
   ["efficace", "effective;efficient"],
   ["renouvelable;renouvelables", "renewable"],
-  ["le recyclage;un recyclage;recyclable", "recycling;a recycling"],
+  ["le recyclage;recyclable", "recycling"],
   ["la solution;une solution;solution", "the solution;a solution;solution"],
   ["le produit;un produit", "the product;a product;product"],
   ["j'adapte", "I adapt;I am adapting"],

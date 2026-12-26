@@ -27,7 +27,7 @@ BBA.list("Y11UC.4", [
   ["après avoir mangé", "after having eaten"],
   ["le sol", "the floor;ground"],
   ["la vue", "the view;view"],
-  ["le Royaume-Uni;un Royaume-Uni", "the United Kingdom;United Kingdom"],
+  ["le Royaume-Uni", "the United Kingdom;United Kingdom"],
   ["le centre;un centre", "the centre;a centre;centre"],
   ["j'aperçois", "I see;I am seeing;I catch sight of;I am catching sight of"],
   ["on peut", "one can;we can;you can"],

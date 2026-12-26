@@ -7,7 +7,7 @@
 BBA.list("Y7U3.4", [
   ["il est", "he is;he's"],
   ["l'heure;une heure", "the hour;the time;an hour;a time;hour;time"],
-  ["le midi;un midi;midi", "midday;noon"],
+  ["le midi;midi", "midday;noon"],
   ["et demie", "half past;thirty;30 past"],
   ["et quart", "quarter past;15 past;fifteen past"],
   ["moins le quart;moins quart", "quarter to"],

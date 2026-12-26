@@ -16,7 +16,7 @@ BBA.list("Y11U6.10", [
   ["nous réglons", "we settle;we are settling;we sort out;we are sorting out"],
   ["durable", "sustainable;lasting"],
   ["efficace", "effective;efficient"],
-  ["le recyclage;un recyclage;recyclable", "recycling;a recycling"],
+  ["le recyclage;recyclable", "recycling"],
   ["la solution;une solution;solution", "the solution;a solution;solution"],
   ["le produit;un produit", "the product;a product;product"],
   ["j'adapte", "I adapt;I am adapting"],

@@ -21,7 +21,7 @@ BBA.list("Y10U4.11", [
   ["visiter", "to visit;visit"],
   ["le professeur;un professeur", "teacher"],
   ["l'élève;un élève;une élève", "the pupil;the student;a pupil;pupil;student"],
-  ["le midi;un midi;midi", "midday;noon"],
+  ["le midi;midi", "midday;noon"],
   ["le voyage", "journey;trip"],
   ["ensuite", "then;next;afterwards"],
   ["après", "after;afterwards"],

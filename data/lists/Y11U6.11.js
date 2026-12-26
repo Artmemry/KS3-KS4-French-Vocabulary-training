@@ -10,7 +10,7 @@ BBA.list("Y11U6.11", [
   ["l'automne;automne", "autumn"],
   ["l'hiver;un hiver", "winter"],
   ["le printemps;printemps", "spring"],
-  ["le soleil;un soleil", "the sun;a sun;sun;the sunshine;a sunshine;sunshine"],
+  ["le soleil", "the sun;sun;the sunshine;sunshine"],
   ["le temps", "the weather;weather;the time;time"],
   ["le vent", "the wind;wind"],
   ["il fait beau", "it is fine;it is nice;the weather is fine;the weather is nice"],

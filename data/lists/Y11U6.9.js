@@ -19,7 +19,7 @@ BBA.list("Y11U6.9", [
   ["sérieusement", "seriously"],
   ["la destruction;une destruction", "the destruction;a destruction;destruction"],
   ["l'effet;un effet", "the effect;an effect;effect"],
-  ["l'environnement;un environnement", "the environment;an environment;environment"],
+  ["l'environnement", "the environment;environment"],
   ["la pollution", "pollution"],
   ["la conséquence;une conséquence", "the consequence;a consequence;consequence"],
   ["grosse", "big f;large f"],
