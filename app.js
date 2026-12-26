@@ -79,7 +79,8 @@ const T={
      first screen reads as a verdict. Counts appear once there is one. */
   unitMeta:(l,w,s,m)=>`${l} leçons · ${w} mots`+(m?` · ${m} maîtrisés`:"")+(s&&!m?` · ${s} vus`:""),
   yearEmpty:"No lists for that year yet.",
-  lessonLine:(n,t,c)=>`Leçon ${n} — ${t} (${c} mots)`,
+  /* A name that carries its own lesson number is shown as it is. */
+  lessonLine:(n,t,c)=>/^(Autumn \d, |\d\.\d )?L\d/.test(t)?`${t} (${c} mots)`:`Leçon ${n} — ${t} (${c} mots)`,
   lessonMeta:(s,m)=>m?`${m} maîtrisés`:(s?`${s} vus`:""),
   accSuffix:" % de précision",
   list:"Liste", practise:"S'entraîner",
@@ -1856,7 +1857,7 @@ function renderSuivi(){
   else{
     const w=el("div",{class:"card"});
     rows.slice(0,8).forEach(r=>w.append(el("div",{style:"display:flex;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line)"},
-      el("div",{style:"flex:1"},el("b",null,T.weakLine(r.uid,r.lid.split(".")[1]))," — "+r.title),
+      el("div",{style:"flex:1"},el("b",null,/^(Autumn \d, |\d\.\d )?L\d/.test(r.title)?r.uid:T.weakLine(r.uid,r.lid.split(".")[1]))," — "+r.title),
       el("span",{class:"session-count"},r.acc+" %"),
       el("button",{class:"btn small primary",onclick:()=>startLesson(r.uid,r.lid)},T.practise))));
     v.append(w);
