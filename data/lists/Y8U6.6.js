@@ -19,7 +19,7 @@ BBA.list("Y8U6.6", [
   ["l'importance", "importance"],
   ["le projet", "project"],
   ["le rôle", "role"],
-  ["je sais", "I know;l know"],
+  ["je sais", "I know"],
   ["tu sais", "you know"],
   ["nous savons", "we know"]
 ]);

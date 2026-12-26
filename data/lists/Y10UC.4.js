@@ -14,7 +14,7 @@ BBA.list("Y10UC.4", [
   ["que;qu'", "what;that"],
   ["lu", "has read;have read"],
   ["le jeu;un jeu", "game"],
-  ["il va", "he goes;she goes"],
+  ["il va", "he goes"],
   ["tu vas", "you go"],
   ["l'e-mail", "email"],
   ["peu", "few;little"],

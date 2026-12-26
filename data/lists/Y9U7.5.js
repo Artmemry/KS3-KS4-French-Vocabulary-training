@@ -37,7 +37,7 @@ BBA.list("Y9U7.5", [
   ["Noël", "Christmas;xmas"],
   ["Pâques", "Easter"],
   ["l'anniversaire;anniversaire", "birthday"],
-  ["elle croit", "he believes"],
+  ["elle croit", "she believes"],
   ["il reçoit", "he receives"],
   ["dernier", "last"],
   ["dernière", "last"],

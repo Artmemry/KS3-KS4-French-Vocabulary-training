@@ -33,6 +33,6 @@ BBA.list("Y8UX.1", [
   ["Elle est travailleuse", "She is hardworking"],
   ["Il est curieux", "He is curious"],
   ["Elle est généreuse", "She is generous"],
-  ["Il est courageux", "He is couragous"],
+  ["Il est courageux", "He is courageous"],
   ["il s'appelle", "he is called;His name is"]
 ]);

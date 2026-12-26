@@ -8,7 +8,7 @@ BBA.list("Y7U2.1", [
   ["la francophonie", "French-speaking world;french speaking world;french speaking country"],
   ["mon pays", "my country"],
   ["l'Europe;Europe", "Europe"],
-  ["Angleterre", "England;uk"],
+  ["Angleterre", "England"],
   ["la ville;ville", "town;city"],
   ["nord", "north"],
   ["ouest", "west"],

@@ -26,7 +26,7 @@ BBA.list("Y9UX.4", [
   ["il est courageux", "he is courageous;he is brave"],
   ["elle est forte", "she is strong"],
   ["elle est intelligente", "she is intelligent;she is smart"],
-  ["il est génal", "he is great"],
+  ["il est génial", "he is great"],
   ["fort", "strong;loud;good at"],
   ["finalement", "finally"],
   ["réellement", "really"],

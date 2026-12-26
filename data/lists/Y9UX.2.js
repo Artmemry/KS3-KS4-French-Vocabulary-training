@@ -25,7 +25,7 @@ BBA.list("Y9UX.2", [
   ["à gauche", "on the left;to the left"],
   ["à droite", "on the right"],
   ["au centre", "in the centre;in the middle"],
-  ["je n'aime pas", "I don't like;I do not like;i dislike;l don't like"],
+  ["je n'aime pas", "I don't like;I do not like;i dislike"],
   ["je suis allée", "I have gone;I went;i went to"],
   ["je suis sortie", "i went out"],
   ["ami", "friend"],
