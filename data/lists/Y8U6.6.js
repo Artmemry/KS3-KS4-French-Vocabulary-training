@@ -1,25 +1,38 @@
-/* Y8U6.6 — L9 · Skills Quel est l’emploi de tes rêves ? Pourquoi ?
-   Year 8 · Unité 6 — Les métiers — careers
-   One pair per line: ["French", "English"]. Separate interchangeable
-   forms with a semicolon — "le garçon;un garçon" / "the boy;a boy;boy".
+/* Y8U6.6 — ¿Dónde vas a trabajar? ¿por qué?
+   Year 8 · Unidad 6 — La comida y la salud — food and health
+   One pair per line: ["Spanish", "English"]. Separate interchangeable
+   forms with a semicolon — "el chico;un chico" / "the boy;a boy;boy".
    Add, remove or reorder freely: a word keeps its place in a student's
-   progress as long as its French stays the same. */
+   progress as long as its Spanish stays the same. */
 BBA.list("Y8U6.6", [
-  ["idéal", "ideal"],
-  ["meilleur;meilleure;meilleurs;meilleures", "better;best"],
-  ["ordinaire", "ordinary"],
-  ["personnel", "personal"],
-  ["pire;pires", "worse;worst"],
-  ["le poste", "post;job;position"],
-  ["le rêve", "dream"],
-  ["le service", "service"],
-  ["l'ambition", "ambition"],
-  ["le détail", "detail"],
-  ["l'e-mail", "email"],
-  ["l'importance", "importance"],
-  ["le projet", "project"],
-  ["le rôle", "role"],
-  ["je sais", "I know"],
-  ["tu sais", "you know"],
-  ["nous savons", "we know"]
+  ["la compañía;la empresa", "the company;the business;the enterprise"],
+  ["la oficina;oficina", "the office;office"],
+  ["sentado", "sitting"],
+  ["de pie", "standing"],
+  ["fuera", "outside"],
+  ["al aire libre", "outdoors;outside"],
+  ["ganar", "to earn"],
+  ["salario mejor", "better salary"],
+  ["empresa grande", "big company;large business"],
+  ["compañía internacional", "international company"],
+  ["oficina principal", "main office"],
+  ["empresa personal", "personal company"],
+  ["oficina ordinaria", "ordinary office"],
+  ["para ganar más", "in order to earn more"],
+  ["hospital", "hospital"],
+  ["la organización", "the organisation"],
+  ["el salario", "the salary"],
+  ["trabajamos", "we work"],
+  ["el empleado", "the employee"],
+  ["la reunión", "the meeting"],
+  ["el horario", "the timetable;the schedule;timetable;schedule"],
+  ["el contrato", "the contract"],
+  ["el puesto", "the position"],
+  ["la entrevista", "the interview"],
+  ["el ascenso", "the promotion"],
+  ["el despido", "the dismissal"],
+  ["el currículum", "the CV"],
+  ["el sueldo", "the wage"],
+  ["la jornada laboral", "the workday"],
+  ["la tarea", "the task"]
 ]);
