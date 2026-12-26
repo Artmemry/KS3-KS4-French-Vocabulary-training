@@ -1,22 +1,34 @@
-/* Y8U4.12 — Si hace calor voy a bañarme
-   Year 8 · Unidad 4 — Mi modelo y mis pasatiempos — role models and free time
-   One pair per line: ["Spanish", "English"]. Separate interchangeable
-   forms with a semicolon — "el chico;un chico" / "the boy;a boy;boy".
+/* Y8U4.12 — L16 · Cinema - Role Play at the cinema
+   Year 8 · Unité 4 — Le temps libre — free time
+   One pair per line: ["French", "English"]. Separate interchangeable
+   forms with a semicolon — "le garçon;un garçon" / "the boy;a boy;boy".
    Add, remove or reorder freely: a word keeps its place in a student's
-   progress as long as its Spanish stays the same. */
+   progress as long as its French stays the same. */
 BBA.list("Y8U4.12", [
-  ["jugar en línea", "to play online"],
-  ["jugar en el ordenador", "to play on computer"],
-  ["vas", "you go"],
-  ["vamos", "we go"],
-  ["van", "they go"],
-  ["Si hace sol", "If it's sunny"],
-  ["Si llueve", "If it rains"],
-  ["Si hay viento", "If it's windy"],
-  ["cantar", "sing"],
-  ["bailar", "dance"],
-  ["jugar", "play;to play"],
-  ["practicar", "to practise;practise;practice"],
-  ["sí, vamos", "yes, let's go;yes let's go"],
-  ["Vamos juntos", "Let's go together"]
+  ["le billet", "ticket"],
+  ["le coût", "cost"],
+  ["l'euro", "euro"],
+  ["la monnaie", "change;currency"],
+  ["le prix", "price"],
+  ["combien ?", "how many?;how much?;how much;how many"],
+  ["j'achète", "I buy"],
+  ["tu achètes", "you buy"],
+  ["ça coûte", "it costs;that costs"],
+  ["je demande", "I ask"],
+  ["tu demandes", "you ask"],
+  ["je me demande", "I wonder"],
+  ["tu te demandes", "you wonder"],
+  ["je paie", "I pay"],
+  ["je répète", "I repeat"],
+  ["le portable", "mobile phone;phone;mobile"],
+  ["les baskets", "trainers"],
+  ["les chaussettes", "socks"],
+  ["les chaussures", "shoes"],
+  ["la chemise", "shirt"],
+  ["la cravate", "tie"],
+  ["la jupe", "skirt"],
+  ["le pantalon", "trousers"],
+  ["le sac", "bag"],
+  ["le livre", "book"],
+  ["le stylo", "pen"]
 ]);
