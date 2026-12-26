@@ -14,5 +14,5 @@ BBA.list("Y10U1.1", [
   ["la fête de la musique", "World Music Day"],
   ["la musique classique", "classical music"],
   ["j'adore la musique classique", "I love classical music"],
-  ["ça va bien", "I am good;it fits;I am well"]
+  ["ça va bien", "I'm fine;I am well;it's going well;I am good;it fits"]
 ]);

@@ -43,7 +43,7 @@ BBA.list("Y10U2.11", [
   ["faire la fête", "to party;to have a party;party"],
   ["étonnant", "surprising;amazing"],
   ["je vais", "I go;I am going;i'm going"],
-  ["ça va bien", "I am good;it fits;I am well"],
+  ["ça va bien", "I'm fine;I am well;it's going well;I am good;it fits"],
   ["sortir", "to go out;exit;leave;to leave;go out;to take out;to exit"],
   ["copain;copine", "friend;mate"],
   ["copine (f)", "friend (f);mate (f)"],

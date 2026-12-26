@@ -10,7 +10,7 @@ BBA.list("Y7UC.2", [
   ["l'accent aigu", "the acute accent"],
   ["la cédille", "cedilla"],
   ["Comment ça s'écrit ?", "How do you spell it?;how is it spelt"],
-  ["Ça s'écrit ...", "It is spelled ..."],
+  ["Ça s'écrit ...", "It is spelt ...;It is spelled ..."],
   ["toi", "you"],
   ["l'accent grave", "the grave accent"],
   ["c'est", "it is;it's"],

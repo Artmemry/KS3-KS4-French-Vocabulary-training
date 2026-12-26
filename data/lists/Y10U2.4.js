@@ -22,7 +22,7 @@ BBA.list("Y10U2.4", [
   ["le premier;la première", "first"],
   ["le quatrième;la quatrième", "fourth"],
   ["notre;nos", "our"],
-  ["l'appartement", "apartment;flat"],
+  ["l'appartement", "flat;apartment"],
   ["le bureau", "office;desk"],
   ["la chambre;chambre", "bedroom;room"],
   ["la cuisine", "kitchen"],

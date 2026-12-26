@@ -12,7 +12,7 @@ BBA.list("Y11UC.1", [
   ["ces", "these"],
   ["chapeau;un chapeau", "hat;a hat"],
   ["dépenser", "to spend;spend"],
-  ["un pull", "a sweater;a jumper;a pullover"],
+  ["un pull", "a jumper;a sweater;a pullover"],
   ["des baskets", "trainers"],
   ["une chemise", "a shirt;shirt"],
   ["une jupe", "a skirt"],

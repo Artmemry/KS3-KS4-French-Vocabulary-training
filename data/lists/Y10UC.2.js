@@ -32,7 +32,7 @@ BBA.list("Y10UC.2", [
   ["sanctionner", "to sanction"],
   ["récompenser", "to reward"],
   ["surveiller", "to supervise"],
-  ["la récréation;la récré;récréation", "recess;break"],
+  ["la récréation;la récré;récréation", "break;playtime;recess;recreation"],
   ["visiter", "to visit;visit"],
   ["découvrir", "to discover;discover"]
 ]);

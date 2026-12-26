@@ -20,7 +20,7 @@ BBA.list("Y10U2.5", [
   ["partager", "to share;share"],
   ["la table;table", "table;table (f)"],
   ["petit-déjeuner", "breakfast"],
-  ["l'appartement", "apartment;flat"],
+  ["l'appartement", "flat;apartment"],
   ["la chambre;chambre", "bedroom;room"],
   ["la maison;une maison", "house;home"],
   ["habiter", "to live;live"],

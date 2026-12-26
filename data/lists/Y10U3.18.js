@@ -57,7 +57,7 @@ BBA.list("Y10U3.18", [
   ["froid;froide", "cold"],
   ["malade", "ill;sick"],
   ["comment ça va?;ça va?", "how are you?"],
-  ["ça va bien", "I am good;it fits;I am well"],
+  ["ça va bien", "I'm fine;I am well;it's going well;I am good;it fits"],
   ["qu'est-ce qui ne va pas?", "what is wrong?;what's wrong?"],
   ["la fièvre", "the temperature;the fever"],
   ["l'hôpital", "the hospital;hospital"],

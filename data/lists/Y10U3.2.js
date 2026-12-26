@@ -15,7 +15,7 @@ BBA.list("Y10U3.2", [
   ["quelquefois;parfois", "sometimes"],
   ["fait;fait de + nom", "does;did;made of + noun"],
   ["ça me fait pleurer", "It makes me cry"],
-  ["le courrier", "the mail"],
+  ["le courrier", "the post (letters);the mail;post;mail"],
   ["Tu t'es fait mal", "You hurt yourself (s)"],
   ["Il s'est fait mal", "He hurt himself"],
   ["Elle s'est fait mal", "She hurt herself"],

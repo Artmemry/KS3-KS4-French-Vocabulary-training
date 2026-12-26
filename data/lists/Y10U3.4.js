@@ -17,7 +17,7 @@ BBA.list("Y10U3.4", [
   ["vouloir", "to want"],
   ["la cour;l'aire", "playground;courtyard"],
   ["pratique", "practical;practise"],
-  ["le courrier", "the mail"],
+  ["le courrier", "the post (letters);the mail;post;mail"],
   ["pouvoir", "to be able to;can"],
   ["nous pouvons", "we are able to;we can"],
   ["voulons", "we want"],

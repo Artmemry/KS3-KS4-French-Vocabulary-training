@@ -8,7 +8,7 @@ BBA.list("Y10U1.13", [
   ["lire", "to read;read"],
   ["de;d' + article", "of;from"],
   ["l'article", "the article"],
-  ["le courrier", "the mail"],
+  ["le courrier", "the post (letters);the mail;post;mail"],
   ["l'entretien", "the interview"],
   ["le journal", "the newspaper;newspaper"],
   ["la lecture", "the reading"],

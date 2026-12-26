@@ -16,7 +16,7 @@ BBA.list("Y10U3.3", [
   ["faire confiance", "to trust"],
   ["jouer", "to play;play"],
   ["faire la fête", "to party;to have a party;party"],
-  ["le courrier", "the mail"],
+  ["le courrier", "the post (letters);the mail;post;mail"],
   ["devez", "you have to (formal);you must (formal)"],
   ["devons", "we have to;we must"],
   ["on doit", "we have to;we must"],

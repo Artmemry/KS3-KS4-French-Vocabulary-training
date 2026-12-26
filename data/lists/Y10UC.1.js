@@ -27,7 +27,7 @@ BBA.list("Y10UC.1", [
   ["corriger", "to correct;correct"],
   ["tôt", "early"],
   ["la fin", "end"],
-  ["la récréation;la récré;récréation", "recess;break;recreation"],
+  ["la récréation;la récré;récréation", "break;playtime;recess;recreation"],
   ["si je pouvais", "if I could"],
   ["idéal", "ideal"],
   ["l'établissement", "institution"],
