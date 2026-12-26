@@ -37,83 +37,83 @@ window.BBA_INDEX = {
    "lessons": [
     {
      "l": "Y7U1.1",
-     "t": "L1 · La nouvelle année scolaire",
+     "t": "Autumn 1, L1 · La nouvelle année scolaire",
      "n": 9
     },
     {
      "l": "Y7U1.2",
-     "t": "L2 · Les instructions de la classe",
+     "t": "Autumn 1, L2 · Les instructions de la classe",
      "n": 7
     },
     {
      "l": "Y7U1.3",
-     "t": "L3 · Comment tu t'appelles?",
+     "t": "Autumn 1, L3 · Comment tu t'appelles ?",
      "n": 19
     },
     {
-     "l": "Y7U1.4",
-     "t": "L4 · As-tu des frères et soeurs?",
-     "n": 17
-    },
-    {
      "l": "Y7U1.5",
-     "t": "L5 · un, deux, trois",
+     "t": "Autumn 1, L4 · As-tu des frères et sœurs ? (1) avoir",
      "n": 46
     },
     {
+     "l": "Y7U1.12",
+     "t": "Autumn 1, L4 · As-tu des frères et sœurs ? (2) la famille",
+     "n": 28
+    },
+    {
      "l": "Y7U1.6",
-     "t": "L6 · Quel âge as-tu?",
+     "t": "Autumn 1, L5 · un, deux, trois",
      "n": 32
     },
     {
      "l": "Y7U1.7",
-     "t": "L7 · les nombres et les mois",
+     "t": "Autumn 1, L6 · Quel âge as-tu ?",
      "n": 26
     },
     {
      "l": "Y7U1.8",
-     "t": "L8 · Quelle est la date de ton anniversaire?",
+     "t": "Autumn 1, L7 · les nombres et les mois",
      "n": 30
     },
     {
      "l": "Y7U1.9",
-     "t": "L9 · Je parle",
+     "t": "Autumn 1, L8 · Quelle est la date de ton anniversaire ?",
      "n": 14
     },
     {
      "l": "Y7U1.10",
-     "t": "L11 · As-tu un animal domestique de compagine?",
+     "t": "Autumn 2, L1 · As-tu un animal ?",
      "n": 11
     },
     {
      "l": "Y7U1.11",
-     "t": "L12 · J'ai deux chats noirs",
+     "t": "Autumn 2, L2 · J'ai deux chats noirs",
      "n": 19
     },
     {
-     "l": "Y7U1.12",
-     "t": "L13 · J'ai les cheveux bruns",
-     "n": 28
-    },
-    {
-     "l": "Y7U1.13",
-     "t": "L14 · Je suis timide",
-     "n": 35
-    },
-    {
      "l": "Y7U1.14",
-     "t": "L15 · Ma famille",
+     "t": "Autumn 2, L3–L4 · J'ai les cheveux bruns / Il a les yeux bleus",
      "n": 7
     },
     {
+     "l": "Y7U1.16",
+     "t": "Autumn 2, L5 · Je suis timide",
+     "n": 25
+    },
+    {
+     "l": "Y7U1.13",
+     "t": "Autumn 2, L6 · Ma famille",
+     "n": 35
+    },
+    {
      "l": "Y7U1.15",
-     "t": "L16 · Comment est-il?",
+     "t": "Autumn 2, L7 · Comment est-il ?",
      "n": 34
     },
     {
-     "l": "Y7U1.16",
-     "t": "L17 · Les pays francophones",
-     "n": 25
+     "l": "Y7U1.4",
+     "t": "Autumn 2, L8–L9 · Les pays francophones",
+     "n": 17
     }
    ]
   },
@@ -335,72 +335,72 @@ window.BBA_INDEX = {
    "lessons": [
     {
      "l": "Y8U4.1",
-     "t": "L1 · Role Models — Describe a person important to you",
+     "t": "Autumn 1, L1 · Mon modèle s'appelle Stromae",
      "n": 52
     },
     {
      "l": "Y8U4.2",
-     "t": "L2 · Role Models - What activities do you do in the evening? — Role Models",
+     "t": "Autumn 1, L3–L5 · Le soir je prépare le dîner / Qu'est-ce que tu fais le soir ?",
      "n": 18
     },
     {
      "l": "Y8U4.3",
-     "t": "L4 · Sports and Hobbies - What other hobbies do you do?",
+     "t": "Autumn 1, L6–L7 · Je fais de la natation / Tu joues d'un instrument de musique ?",
      "n": 46
     },
     {
      "l": "Y8U4.4",
-     "t": "L6 · Sports and Hobbies - What other hobbies do you do?",
+     "t": "Autumn 1, L8 · Qu'est-ce que tu aimes faire dans ton temps libre ?",
      "n": 12
     },
     {
      "l": "Y8U4.5",
-     "t": "L7 · Sports and Hobbies - What do you want to do with your free time (vouloir)?",
+     "t": "What do you want to do with your free time? (vouloir)",
      "n": 27
     },
     {
      "l": "Y8U4.6",
-     "t": "L8 · Sports and Hobbies - What can you do with your free time (pouvoir)?",
+     "t": "What can you do with your free time? (pouvoir)",
      "n": 21
     },
     {
      "l": "Y8U4.7",
-     "t": "L9 · Sports and Hobbies - What do you need to do with your free time (devoir)?",
+     "t": "What do you need to do with your free time? (devoir)",
      "n": 13
     },
     {
      "l": "Y8U4.8",
-     "t": "L10 · Weather - Describe the weather",
+     "t": "Autumn 1, L9 · Quel temps fait-il aujourd'hui ?",
      "n": 11
     },
     {
      "l": "Y8U4.9",
-     "t": "L11 · Weather - What activities do you do during different weather or seasons?",
+     "t": "Autumn 1, L10 · Que fais-tu quand il fait beau ?",
      "n": 13
     },
     {
      "l": "Y8U4.10",
-     "t": "L12 · Weather - What plans are you going to do with the weather?",
+     "t": "Autumn 2, L1–L2 · J'aime les films d'action ; les nombres 0–30",
      "n": 41
     },
     {
      "l": "Y8U4.11",
-     "t": "L14 · Cinema - Make a plan with a friend at the cinema",
+     "t": "Autumn 2, L4 · Numbers up to 1000, prices",
      "n": 15
     },
     {
      "l": "Y8U4.12",
-     "t": "L16 · Cinema - Role Play at the cinema",
+     "t": "Autumn 2, L5 · Je voudrais un billet pour…",
      "n": 26
     },
     {
      "l": "Y8U4.13",
-     "t": "L17 · Shopping - What do you like to buy at the shops?",
+     "t": "Autumn 2, L6 · Qu'est-ce que tu portes le week-end ?",
      "n": 9
     },
     {
      "l": "Y8U4.14",
-     "t": "L18 · Shopping - Role Play while shopping",
+     "t": "Autumn 2, L7 · Je voudrais acheter une robe verte",
      "n": 25
     }
    ]
@@ -528,7 +528,7 @@ window.BBA_INDEX = {
     },
     {
      "l": "Y9U7.3",
-     "t": "7.1 L5 · L6 - Que fais-tu pour rester en forme?",
+     "t": "7.1 L5 · L6 - Que manges-tu pour rester en forme ? / Je ne fais jamais de sport",
      "n": 21
     },
     {
@@ -1022,52 +1022,52 @@ window.BBA_INDEX = {
    "lessons": [
     {
      "l": "Y10U4.1",
-     "t": "L1 · Immediate Future Tense",
+     "t": "L1 · What subjects do you study and why? / Quelles matières étudies-tu ? Pourquoi ?",
      "n": 30
     },
     {
      "l": "Y10U4.2",
-     "t": "L2 · What are your plans post-GCSE? Qu'est-ce que tu vas faire après les GCSEs ?",
+     "t": "L2 · What subjects do you like and why? / Quelles matières aimes-tu ? Pourquoi ?",
      "n": 55
     },
     {
      "l": "Y10U4.3",
-     "t": "L3 · (Higher Only) (Simple / Inflectional) Future Tense",
+     "t": "L3 · What do you do in lessons? / Que fais-tu normalement en classe ?",
      "n": 58
     },
     {
      "l": "Y10U4.4",
-     "t": "L4 · Will you go to university? / Vas-tu aller / Iras-tu à l'université?",
+     "t": "L4 · Higher only: What do you have to do in class? / Que faut-il faire en classe ?",
      "n": 56
     },
     {
      "l": "Y10U4.5",
-     "t": "L5 · (Higher only) Will you go to university? / Iras-tu à l'université?",
+     "t": "L5 · What time is it? / Quelle heure est-il ?",
      "n": 32
     },
     {
      "l": "Y10U4.6",
-     "t": "L6 · What job are you going to do in the future and why? Where are you going to work? Quel travail vas-tu faire / Quel métier feras-tu à l'avenir? Pourquoi? Où vas-tu travailler/ travailleras-tu?",
+     "t": "L6 · What's a typical school day like? / Décris une journée typique au collège",
      "n": 26
     },
     {
      "l": "Y10U4.7",
-     "t": "L7 · What are the pros and cons of different jobs? Quels sont les avantages et les inconvénients de differents emplois ?",
+     "t": "L7 · Describe your school. Do you like it and why? / Décris ton collège",
      "n": 34
     },
     {
      "l": "Y10U4.8",
-     "t": "L8 · Conditional Tense",
+     "t": "L8 · What do you think of school uniform? / Que penses-tu de ton uniforme scolaire ?",
      "n": 28
     },
     {
      "l": "Y10U4.9",
-     "t": "L9 · Would you like to work abroad? Aimerais-tu travailler à l'étranger ?",
+     "t": "L9 · What do you think of the school rules? / Que penses-tu du règlement scolaire ?",
      "n": 19
     },
     {
      "l": "Y10U4.10",
-     "t": "L10 · Have you done work experience? As-tu fait un stage ?",
+     "t": "L10 · Higher only: What do you think of the school rules? / Que penses-tu du règlement scolaire ?",
      "n": 10
     },
     {
@@ -1233,32 +1233,32 @@ window.BBA_INDEX = {
     },
     {
      "l": "Y11U6.9",
-     "t": "L13 · What's the climate like in your region? What's your favourite season and why?",
+     "t": "L13 · What environmental problems are there in your area?",
      "n": 21
     },
     {
      "l": "Y11U6.10",
-     "t": "L15 · Is climate change a big problem?",
+     "t": "L15 · What can we do to protect the planet?",
      "n": 28
     },
     {
      "l": "Y11U6.11",
-     "t": "6.1 L1 · How do you usually travel? How did you used to travel?",
+     "t": "6.1 L1 · What's the climate like in your region? What's your favourite season and why?",
      "n": 25
     },
     {
      "l": "Y11U6.12",
-     "t": "6.1 L2 · What do you think of public transport?",
+     "t": "6.1 L2 · Do you prefer the town or the countryside and why?",
      "n": 16
     },
     {
      "l": "Y11U6.13",
-     "t": "6.1 L3 · Role Play – at the train station (reservations, information)",
+     "t": "6.1 L3 · Is climate change a big problem?",
      "n": 38
     },
     {
      "l": "Y11U6.14",
-     "t": "6.1 L4 · Do you like shopping?",
+     "t": "What can we do to protect the planet? (2)",
      "n": 21
     }
    ]
