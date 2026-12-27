@@ -378,7 +378,7 @@ function el(tag,attrs,...kids){
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function pct(a,b){return b?Math.round(100*a/b):0}
 function stripAcc(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/œ/g,"oe").replace(/æ/g,"ae")}
-function normFr(s){return s.toLowerCase().replace(/’/g,"'").replace(/\s*\([^)]*\)/g,"").replace(/\.{3}$/,"").replace(/[¡!¿?]/g,"").replace(/\s+/g," ").trim()}
+function normFr(s){return s.toLowerCase().replace(/’/g,"'").replace(/\s*\([^)]*\)/g,"").replace(/\s*(?:\.{2,}|…)\s*/g," ").replace(/[¡!¿?]/g,"").replace(/\s+/g," ").trim()}
 function stripArt(s){return s.replace(CFG.artRe,"")}
 function expandEn(s){
   return s
@@ -430,7 +430,7 @@ function plainPresent(raw, entry){
 }
 function sameEn(s){ EN_SAME.forEach(p=>{ s=s.replace(p[0],p[1]); }); return s; }
 function normEn(s){return sameEn(normEn0(s)).replace(/\s+/g," ").trim()}
-function normEn0(s){return expandEn(s.toLowerCase().replace(/’/g,"'")).replace(/-/g," ").replace(/(\w)iz(e[sdr]?|ing|ation)\b/g,"$1is$2").replace(/\s*\([^)]*\)/g,"").replace(/\.{3}$/,"").replace(/[!?.]+$/,"").replace(/\s+/g," ").trim()}
+function normEn0(s){return expandEn(s.toLowerCase().replace(/’/g,"'")).replace(/-/g," ").replace(/(\w)iz(e[sdr]?|ing|ation)\b/g,"$1is$2").replace(/\s*\([^)]*\)/g,"").replace(/\s*(?:\.{2,}|…)\s*/g," ").replace(/[!?.]+$/,"").replace(/\s+/g," ").trim()}
 
 /* ───────── phrase marking ─────────
    Items of 4+ words (quotations, expressions) are marked on MEANING, not wording:
@@ -593,7 +593,7 @@ function xLexkey(s){
 }
 function xCanonEn(s){
   s=s.toLowerCase().replace(/’/g,"'").replace(/-/g," ").replace(/\s*\([^)]*\)/g,"");
-  s=s.replace(/^(the |a |an |to )/,"").replace(/\.{3}$/,"");
+  s=s.replace(/^(the |a |an |to )/,"").replace(/\s*(?:\.{2,}|…)\s*/g," ");
   return s.replace(/\s+/g," ").trim();
 }
 /* These four widen what counts as a correct answer and what the feedback can
@@ -839,6 +839,8 @@ function artCompatible(a, b){
   return x[0] === y[0] || x[0] === "?" || y[0] === "?";
 }
 /* ───────── answer checking ───────── */
+/* one Canada, one Africa: these names never take un or une */
+const PLACE=/^(le |la |l'|les )(afrique|alg[ée]rie|am[ée]rique|angleterre|asie|europe|belgique|france|france d'outre-mer|martinique|suisse|canada|qu[ée]bec|royaume-uni|s[ée]n[ée]gal|tunisie|maroc|maghreb|hexagone|union europ[ée]enne|r[ée]publique dominicaine|espagne|italie|allemagne|guadeloupe|corse)$/;
 function frTiers(raw, variants, allowFuzzy){
   const vars=variants.map(normFr);
   if(vars.includes(raw)) return {q:5,msg:T.exact,cls:"good"};
@@ -850,6 +852,7 @@ function frTiers(raw, variants, allowFuzzy){
     if(rawHasArt && varHasArt){
       const ra=raw.match(CFG.artRe)[0], va=target.match(CFG.artRe)[0];
       if(ra!==va){
+        if(/^une? $/.test(ra) && PLACE.test(target)) return {q:1,msg:"Nearly. Countries, islands and continents take le, la, l' or les, never un or une.",cls:"bad"};
         if(artCompatible(ra,va)) return {q:5,msg:T.artSwap(target),cls:"good"};
         return {q:1,msg:T.artWrong,cls:"bad"};
       }
