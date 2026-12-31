@@ -5,15 +5,15 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U6.4", [
-  ["boîte;une boîte (f)", "box"],
-  ["marque;une marque (f)", "brand;mark"],
-  ["poche;une poche (f)", "pocket"],
-  ["robe;une robe;une robe (f)", "dress;a dress"],
+  ["la boîte;une boîte", "box"],
+  ["la marque;une marque", "brand;mark"],
+  ["la poche;une poche", "pocket"],
+  ["la robe;une robe", "dress;a dress"],
   ["cette;cette (f)", "this (f);that (f)"],
-  ["courses;des courses (pl)", "shopping;errands"],
-  ["vente;une vente (f)", "sale"],
-  ["achat;un achat (m)", "purchase"],
-  ["liste;une liste (f)", "list"],
-  ["offre;une offre (f)", "offer"],
-  ["plastique;le plastique (m)", "plastic"]
+  ["les courses;des courses", "shopping;errands"],
+  ["la vente;une vente", "sale"],
+  ["l'achat;un achat", "purchase"],
+  ["la liste;une liste", "list"],
+  ["l'offre;une offre", "offer"],
+  ["le plastique", "plastic"]
 ]);

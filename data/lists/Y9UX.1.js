@@ -5,12 +5,12 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9UX.1", [
-  ["sœur", "sister"],
-  ["grand-père", "grandfather;grandad"],
-  ["grand-mère", "grandmother"],
-  ["oncle", "uncle"],
-  ["tante;la tante", "aunt;aunty"],
-  ["cousin", "cousin"],
+  ["la sœur", "sister"],
+  ["le grand-père", "grandfather;grandad"],
+  ["la grand-mère", "grandmother"],
+  ["l'oncle", "uncle"],
+  ["la tante", "aunt;aunty"],
+  ["le cousin", "cousin"],
   ["te", "yourself;oneself"],
   ["se", "himself;herself"],
   ["nous", "ourselves (reflexive)"],
@@ -31,8 +31,8 @@ BBA.list("Y9UX.1", [
   ["bavarde", "talkative"],
   ["patient", "patient"],
   ["patiente", "patient"],
-  ["fruits", "fruit"],
-  ["viande", "meat"],
-  ["poisson", "fish"],
-  ["eau", "water"]
+  ["les fruits", "fruit"],
+  ["la viande", "meat"],
+  ["le poisson", "fish"],
+  ["l'eau", "water"]
 ]);

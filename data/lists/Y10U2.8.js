@@ -47,5 +47,5 @@ BBA.list("Y10U2.8", [
   ["l'image", "image;picture"],
   ["la photo", "photo"],
   ["décrire", "to describe;describe"],
-  ["cour", "playground;court"]
+  ["la cour", "playground;court"]
 ]);

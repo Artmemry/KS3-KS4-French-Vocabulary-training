@@ -18,7 +18,7 @@ BBA.list("Y7U1.6", [
   ["treize", "thirteen;13"],
   ["quatorze", "fourteen;14"],
   ["quinze", "fifteen;15"],
-  ["numéro", "number"],
+  ["le numéro", "number"],
   ["deux sœurs qui s'appellent ...", "two sisters called ..."],
   ["J'ai deux soeurs et un frère", "I have two sisters and a brother"],
   ["J'ai deux soeurs mais je n'ai pas de frère", "I have two sisters but I don't have a brother"],

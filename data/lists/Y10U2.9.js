@@ -63,7 +63,7 @@ BBA.list("Y10U2.9", [
   ["sportif;sportive", "sporty;athletic"],
   ["sympa", "nice;kind"],
   ["travailleur", "hardworking (m)"],
-  ["personnalité", "personality"],
+  ["la personnalité", "personality"],
   ["sommes", "we are"],
   ["folle;fou", "crazy (f);silly"],
   ["êtes", "you are (plural)"],

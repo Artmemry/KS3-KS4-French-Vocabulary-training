@@ -20,7 +20,7 @@ BBA.list("Y10UC.5", [
   ["le cas", "the case"],
   ["immédiatement", "immediately"],
   ["faisant", "doing;making"],
-  ["loi", "law"],
+  ["la loi", "law"],
   ["cru", "believed"],
   ["croire", "to believe;believe"],
   ["crois", "believe"],

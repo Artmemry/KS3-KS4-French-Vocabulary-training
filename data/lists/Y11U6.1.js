@@ -6,13 +6,13 @@
    progress as long as its French stays the same. */
 BBA.list("Y11U6.1", [
   ["commun", "common"],
-  ["avion", "plane;aeroplane"],
-  ["bateau", "boat"],
-  ["métro", "underground;tube;metro"],
-  ["train", "train"],
-  ["transports", "public transport;transportation"],
-  ["véhicule", "vehicle"],
-  ["voiture", "car"],
+  ["l'avion", "plane;aeroplane"],
+  ["le bateau", "boat"],
+  ["le métro", "underground;tube;metro"],
+  ["le train", "train"],
+  ["les transports", "public transport;transportation"],
+  ["le véhicule", "vehicle"],
+  ["la voiture", "car"],
   ["la station de métro (f)", "tube station"],
   ["utilise les transports en commun", "use public transport"]
 ]);

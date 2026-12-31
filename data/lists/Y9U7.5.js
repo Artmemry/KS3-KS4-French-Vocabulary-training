@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U7.5", [
-  ["gymnastique", "gymnastics"],
-  ["danse", "dance"],
+  ["la gymnastique", "gymnastics"],
+  ["la danse", "dance"],
   ["la fête;la célébration", "party;festival;celebration"],
   ["la fête de la musique", "music festival;music day"],
   ["le lien;un lien", "link;connection;a link"],
@@ -41,6 +41,6 @@ BBA.list("Y9U7.5", [
   ["il reçoit", "he receives"],
   ["dernier", "last"],
   ["dernière", "last"],
-  ["critique", "review;criticism"],
+  ["la critique", "review;criticism"],
   ["baisser", "to lower;turn down"]
 ]);

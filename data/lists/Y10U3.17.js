@@ -35,12 +35,12 @@ BBA.list("Y10U3.17", [
   ["Elles se sont coupées", "They cut themselves (fp)"],
   ["Elles se sont brûlées", "They burned themselves (fp)"],
   ["bien sûr", "of course"],
-  ["drogue", "drug"],
-  ["énergie", "energy"],
-  ["exercice", "exercise"],
+  ["la drogue", "drug"],
+  ["l'énergie", "energy"],
+  ["l'exercice", "exercise"],
   ["en forme", "in shape;healthy"],
-  ["mouvement", "movement"],
-  ["santé;la santé", "health"],
+  ["le mouvement", "movement"],
+  ["la santé", "health"],
   ["par contre", "however"],
   ["dormir", "to sleep;sleep"],
   ["marcher", "to walk;walk"],
@@ -69,5 +69,5 @@ BBA.list("Y10U3.17", [
   ["se couper", "to cut yourself"],
   ["majeur;majeure", "major;main"],
   ["pourtant", "yet;nonetheless"],
-  ["couple", "couple"]
+  ["le couple", "couple"]
 ]);

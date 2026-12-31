@@ -5,13 +5,13 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11UC.4", [
-  ["feu (m)", "traffic light"],
+  ["le feu", "traffic light"],
   ["ici", "here;right there;right here"],
   ["là", "there"],
   ["là-bas", "over there"],
   ["y", "there"],
   ["il suit", "he follows"],
-  ["vol (m)", "flight;robbery"],
+  ["le vol", "flight;robbery"],
   ["construire", "to build;to construct"],
   ["allez tout droit", "go straight ahead;to go straight;go straight;to go straight ahead;go forward;go straight on;keep going straight;go straight forward"],
   ["ne...aucun", "no;not one;not any"],

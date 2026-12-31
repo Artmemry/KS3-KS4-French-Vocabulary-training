@@ -33,7 +33,7 @@ BBA.list("Y9U8.5", [
   ["l'inondation", "flood"],
   ["la sécheresse", "drought"],
   ["rapide", "fast;quick"],
-  ["modèle", "model;role model"],
+  ["le modèle", "model;role model"],
   ["commander", "to order;command;order"],
   ["coûter", "to cost"]
 ]);

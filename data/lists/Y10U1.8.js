@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y10U1.8", [
-  ["musique", "music"],
+  ["la musique", "music"],
   ["préféré", "favourite;preferred"],
   ["écouter", "to listen;listen"],
   ["écouter de la musique", "to listen to music"],
@@ -18,7 +18,7 @@ BBA.list("Y10U1.8", [
   ["général", "general"],
   ["traditionnel", "traditional"],
   ["comme", "as;like"],
-  ["écouteurs", "headphones;earbuds"],
+  ["les écouteurs", "headphones;earbuds"],
   ["Mon genre de musique préférée c'est la pop", "my favourite genre of music is pop"],
   ["j'adore la musique classique", "I love classical music"],
   ["je n'aime pas le rock", "I don't like rock;I do not like rock"]

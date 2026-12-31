@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y10U1.1", [
-  ["musique", "music"],
-  ["sport", "sport"],
+  ["la musique", "music"],
+  ["le sport", "sport"],
   ["j'adore", "I love"],
   ["je déteste", "I hate"],
   ["écouter de la musique", "to listen to music"],

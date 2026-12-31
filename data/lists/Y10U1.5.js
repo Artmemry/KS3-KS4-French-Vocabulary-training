@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y10U1.5", [
-  ["histoire;l'histoire", "history"],
+  ["l'histoire", "history"],
   ["l'action", "action"],
   ["l'amour", "love"],
   ["le film", "film"],

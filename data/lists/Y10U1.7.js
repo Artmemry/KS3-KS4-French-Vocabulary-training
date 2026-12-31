@@ -23,6 +23,6 @@ BBA.list("Y10U1.7", [
   ["finir", "to finish;finish"],
   ["durer", "to last;last"],
   ["voir", "to see;see"],
-  ["coût", "cost"],
+  ["le coût", "cost"],
   ["je suis d'accord avec", "I agree with"]
 ]);

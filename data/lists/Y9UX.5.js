@@ -16,7 +16,7 @@ BBA.list("Y9UX.5", [
   ["vos", "your"],
   ["c'était", "it was"],
   ["la vie", "life"],
-  ["foule", "crowd"],
+  ["la foule", "crowd"],
   ["scolaire", "school"],
   ["la comédie", "comedy"],
   ["le drame", "drama"],

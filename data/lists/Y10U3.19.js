@@ -70,5 +70,5 @@ BBA.list("Y10U3.19", [
   ["aussi...que;aussi que", "as...as;as as"],
   ["ainsi", "so;thus"],
   ["cependant;pourtant;toutefois", "however"],
-  ["couple", "couple"]
+  ["le couple", "couple"]
 ]);

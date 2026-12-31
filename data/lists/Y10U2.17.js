@@ -17,7 +17,7 @@ BBA.list("Y10U2.17", [
   ["nouveau;nouveaux;nouvelle", "new"],
   ["les données", "data"],
   ["souvent", "often"],
-  ["association", "organisation;charity;club;association"],
+  ["l'association", "organisation;charity;club;association"],
   ["chez", "at the house of;to the house of"],
   ["spécial", "special"],
   ["presque", "nearly;almost"],
@@ -38,12 +38,12 @@ BBA.list("Y10U2.17", [
   ["sortir", "to go out;exit;leave;to leave;go out;to take out;to exit"],
   ["surprendre", "to surprise"],
   ["la même chose", "same thing"],
-  ["anniversaire", "birthday"],
+  ["l'anniversaire", "birthday"],
   ["la date", "the date;date"],
   ["tous", "everyone;all of them"],
   ["tout le monde", "everybody;everyone"],
   ["religieux", "religious"],
-  ["nouvel An", "New Year's Day"],
-  ["tradition", "tradition"],
-  ["veille", "the night before;eve"]
+  ["le nouvel An;le Nouvel An", "New Year's Day"],
+  ["la tradition", "tradition"],
+  ["la veille", "the night before;eve"]
 ]);

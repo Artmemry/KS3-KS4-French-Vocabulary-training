@@ -21,7 +21,7 @@ BBA.list("Y10U3.4", [
   ["pouvoir", "to be able to;can"],
   ["nous pouvons", "we are able to;we can"],
   ["voulons", "we want"],
-  ["plat", "dish;course"],
+  ["le plat", "dish;course"],
   ["le courage", "courage;bravery"],
   ["vouloir dire", "to mean;to want to say"],
   ["couru", "ran"],

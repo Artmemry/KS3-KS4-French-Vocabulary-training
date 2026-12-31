@@ -21,7 +21,7 @@ BBA.list("Y10U2.13", [
   ["ça m'a fait rire", "It made me laugh"],
   ["être en train de", "to be in the middle of"],
   ["être", "being"],
-  ["traitement", "treatment;salary"],
+  ["le traitement", "treatment;salary"],
   ["le jardin;jardin", "garden;yard"],
   ["la famille;famille", "family"],
   ["généralement", "generally"],

@@ -17,7 +17,7 @@ BBA.list("Y10U2.4", [
   ["la salle des professeurs", "staffroom"],
   ["aimer", "to like;like"],
   ["j'adore la musique classique", "I love classical music"],
-  ["petit-déjeuner", "breakfast"],
+  ["le petit-déjeuner", "breakfast"],
   ["deuxième", "second;2nd"],
   ["le premier;la première", "first"],
   ["le quatrième;la quatrième", "fourth"],

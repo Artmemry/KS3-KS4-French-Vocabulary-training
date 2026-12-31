@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U9.6", [
-  ["futur", "future"],
+  ["le futur", "future"],
   ["petit", "small;little"],
   ["petite", "small;little"],
   ["avant", "before"],
@@ -47,13 +47,13 @@ BBA.list("Y9U9.6", [
   ["un film", "a film"],
   ["limiter", "to limit;limit"],
   ["enregistrer", "to record;record"],
-  ["portable", "mobile phone;phone"],
-  ["abonnement", "subscription"],
-  ["console", "console"],
-  ["cybercriminalité", "cybercrime;online crime"],
-  ["écouteurs", "headphones;earbuds"],
-  ["e-mail", "email"],
-  ["fan", "fan;supporter"],
-  ["harcèlement", "bullying;harassment"],
+  ["le portable", "mobile phone;phone"],
+  ["l'abonnement", "subscription"],
+  ["la console", "console"],
+  ["la cybercriminalité", "cybercrime;online crime"],
+  ["les écouteurs", "headphones;earbuds"],
+  ["l'e-mail", "email"],
+  ["le fan", "fan;supporter"],
+  ["le harcèlement", "bullying;harassment"],
   ["la déforestation", "deforestation"]
 ]);

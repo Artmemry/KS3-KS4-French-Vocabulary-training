@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U5.3", [
-  ["transports", "public transport;transportation"],
+  ["les transports", "public transport;transportation"],
   ["la poste (f)", "post office"],
   ["encore", "again;still;yet"],
   ["la boulangerie;une boulangerie", "the bakery;a bakery;bakery"],

@@ -28,7 +28,7 @@ BBA.list("Y10U3.3", [
   ["elle veut", "she wants"],
   ["voulez", "you want (formal)"],
   ["voulons", "we want"],
-  ["plat", "dish;course"],
+  ["le plat", "dish;course"],
   ["le courage", "courage;bravery"],
   ["couru", "ran"],
   ["courir", "to run"],

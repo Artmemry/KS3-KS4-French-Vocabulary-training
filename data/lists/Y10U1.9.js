@@ -10,7 +10,7 @@ BBA.list("Y10U1.9", [
   ["le chanteur", "the singer"],
   ["culturel", "cultural"],
   ["étonnant", "surprising;amazing"],
-  ["culture", "culture"],
+  ["la culture", "culture"],
   ["la danse", "dance;the dance"],
   ["chanter", "to sing"],
   ["dans", "in;inside"]

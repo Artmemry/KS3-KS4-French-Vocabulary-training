@@ -27,5 +27,5 @@ BBA.list("Y9U8.8", [
   ["voler", "to steal"],
   ["envoyer", "to send;send"],
   ["partager", "to share;share"],
-  ["concours", "competition"]
+  ["le concours", "competition"]
 ]);

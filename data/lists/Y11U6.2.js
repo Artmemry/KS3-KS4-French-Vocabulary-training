@@ -12,10 +12,10 @@ BBA.list("Y11U6.2", [
   ["régulier", "regular"],
   ["en retard", "late"],
   ["rapidement;vite", "quickly;fast"],
-  ["avantage", "advantage;pro"],
-  ["inconvénient", "inconvenience;disadvantage;con"],
-  ["trafic", "traffic"],
-  ["voyage", "journey;travel;trip"],
+  ["l'avantage", "advantage;pro"],
+  ["l'inconvénient", "inconvenience;disadvantage;con"],
+  ["le trafic", "traffic"],
+  ["le voyage", "journey;travel;trip"],
   ["attendre", "to wait;wait"],
   ["conduire", "to drive;to lead"],
   ["contrôler", "to check;to control"],
@@ -23,5 +23,5 @@ BBA.list("Y11U6.2", [
   ["manquer", "to miss;to lack;miss"],
   ["s'asseoir", "to sit;to sit down"],
   ["il manque...;il manque", "...is missing;... is missing"],
-  ["manque (m);le manque;un manque", "lack;the lack;a lack;the shortage;a shortage;shortage"]
+  ["le manque;un manque", "lack;the lack;a lack;the shortage;a shortage;shortage"]
 ]);

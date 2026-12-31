@@ -12,7 +12,7 @@ BBA.list("Y11U6.3", [
   ["la gare", "station;railway station;train station"],
   ["le train", "train"],
   ["le billet", "ticket"],
-  ["arrivée (f);l'arrivée", "arrival;the arrival"],
+  ["l'arrivée", "arrival;the arrival"],
   ["le départ;départ", "departure;start"],
   ["arriver", "to arrive;to get"],
   ["partir", "to leave;to depart;leave;depart"],

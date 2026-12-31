@@ -18,7 +18,7 @@ BBA.list("Y10UC.4", [
   ["tu vas", "you go"],
   ["l'e-mail", "email"],
   ["peu", "few;little"],
-  ["but", "goal;aim;purpose"],
+  ["le but", "goal;aim;purpose"],
   ["devoir", "to have to;must;have to;to must"],
   ["je dois", "I have to;I must"],
   ["tu dois", "you have to;you must"],

@@ -19,7 +19,7 @@ BBA.list("Y9U7.7", [
   ["le problème", "problem;issue"],
   ["gros", "big;fat"],
   ["grosse", "big;fat"],
-  ["secret", "secret"],
+  ["le secret", "secret"],
   ["l'indépendance", "independence"],
   ["l'émotion", "emotion"],
   ["un adolescent", "teenager"],
@@ -33,8 +33,8 @@ BBA.list("Y9U7.7", [
   ["rire", "to laugh;laugh"],
   ["une adolescente", "teenager"],
   ["le problème social", "social problem"],
-  ["application", "app"],
-  ["communication", "communication"],
-  ["données", "data"],
+  ["l'application", "app"],
+  ["la communication", "communication"],
+  ["les données", "data"],
   ["La pollution est un problème.", "Pollution is a problem"]
 ]);

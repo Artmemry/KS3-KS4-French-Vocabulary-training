@@ -28,7 +28,7 @@ BBA.list("Y10U3.8", [
   ["délicieux", "delicious"],
   ["savoureux", "tasty"],
   ["sucré", "sweet;sugary"],
-  ["goût", "taste"],
+  ["le goût", "taste"],
   ["maintenant", "now"],
   ["souffrir", "to suffer;be in pain"]
 ]);

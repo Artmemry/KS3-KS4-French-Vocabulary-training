@@ -15,7 +15,7 @@ BBA.list("Y10U2.2", [
   ["bleu", "blue"],
   ["vert", "green"],
   ["longtemps", "a long time;long time"],
-  ["petit-déjeuner", "breakfast"],
+  ["le petit-déjeuner", "breakfast"],
   ["avoir mal", "to ache;to hurt"],
   ["nous avons", "we have"],
   ["vous avez", "you guys have"],
@@ -44,5 +44,5 @@ BBA.list("Y10U2.2", [
   ["s'appeler", "to be called"],
   ["avoir", "to have;have"],
   ["avoir ... ans;avoir...ans", "to be ... years old;to be...years old"],
-  ["cour", "playground;court"]
+  ["la cour", "playground;court"]
 ]);

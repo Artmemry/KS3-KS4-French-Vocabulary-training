@@ -5,10 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U7.4", [
-  ["porc", "pork"],
-  ["riz", "rice"],
+  ["le porc", "pork"],
+  ["le riz", "rice"],
   ["il faut", "it is necessary;one must;you must"],
-  ["drogue", "drug"],
+  ["la drogue", "drug"],
   ["bouger", "to move"],
   ["dormir", "to sleep;sleep"],
   ["se lever", "to get up;get up;to stand up;to wake up;to stand"],
@@ -19,7 +19,7 @@ BBA.list("Y9U7.4", [
   ["prendre", "to take;take"],
   ["mental", "mental"],
   ["en ce moment", "at the moment"],
-  ["bien-être", "wellbeing"],
+  ["le bien-être", "wellbeing"],
   ["physique", "physical"],
   ["bon", "good"],
   ["bonne", "good"]

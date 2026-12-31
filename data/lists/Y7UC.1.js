@@ -11,7 +11,7 @@ BBA.list("Y7UC.1", [
   ["un an", "a year"],
   ["des ans", "years"],
   ["quel", "which;what"],
-  ["âge", "age"],
+  ["l'âge", "age"],
   ["une", "a (f)"],
   ["des", "some"],
   ["le rat", "rat"],

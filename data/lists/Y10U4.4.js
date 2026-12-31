@@ -42,7 +42,7 @@ BBA.list("Y10U4.4", [
   ["la salle de classe", "classroom"],
   ["l'expérience", "experience"],
   ["Je n'aime pas l'uniforme", "I don't like the uniform"],
-  ["silence", "silence"],
+  ["le silence", "silence"],
   ["en classe", "in class"],
   ["écrire un compte-rendu", "to write a report"],
   ["la classe", "class;classroom"],

@@ -5,12 +5,12 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11UC.1", [
-  ["sac", "bag"],
+  ["le sac", "bag"],
   ["ce", "this (m)"],
   ["cet", "this (masculine - before vowel)"],
   ["c'", "this (shortened form)"],
   ["ces", "these"],
-  ["chapeau;un chapeau", "hat;a hat"],
+  ["le chapeau;un chapeau", "hat;a hat"],
   ["dépenser", "to spend;spend"],
   ["un pull", "a jumper;a sweater;a pullover"],
   ["des baskets", "trainers"],

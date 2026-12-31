@@ -5,18 +5,18 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U7.2", [
-  ["cousine", "cousin"],
-  ["fille;la fille", "daughter;the girl;girl"],
+  ["la cousine", "cousin"],
+  ["la fille", "daughter;the girl;girl"],
   ["s'entendre", "to get along"],
   ["s'amuser", "to have fun;to enjoy oneself;to amuse oneself"],
   ["je m'entends bien avec", "I get on well with;I get along well with"],
   ["nous nous entendons bien", "we get on well;we get along well"],
-  ["relation", "relationship"],
+  ["la relation", "relationship"],
   ["parce que", "because"],
   ["car", "because"],
   ["me", "myself"],
-  ["joueur", "player"],
-  ["écran", "screen"],
+  ["le joueur", "player"],
+  ["l'écran", "screen"],
   ["gratuit", "free"],
   ["nuire (à)", "to harm"]
 ]);

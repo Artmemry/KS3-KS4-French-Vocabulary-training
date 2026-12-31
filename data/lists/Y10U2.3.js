@@ -18,7 +18,7 @@ BBA.list("Y10U2.3", [
   ["vert", "green"],
   ["comme", "as;like"],
   ["longtemps", "a long time;long time"],
-  ["petit-déjeuner", "breakfast"],
+  ["le petit-déjeuner", "breakfast"],
   ["ne...personne", "not anyone;no-one"],
   ["personne;la personne", "nobody;people;person"],
   ["nous avons", "we have"],
@@ -38,7 +38,7 @@ BBA.list("Y10U2.3", [
   ["les yeux", "eyes"],
   ["la mère;mère", "mother;mum"],
   ["le père;un père;père", "father;dad"],
-  ["jumeau;jumelle;jumeaux", "twin"],
+  ["le jumeau;jumelle;jumeaux", "twin"],
   ["unique", "unique;only (child)"],
   ["l'animal;les animaux", "animal;animals"],
   ["le beau-père", "step-father;step-dad"],
@@ -67,5 +67,5 @@ BBA.list("Y10U2.3", [
   ["s'appeler", "to be called"],
   ["avoir", "to have;have"],
   ["avoir ... ans;avoir...ans", "to be ... years old;to be...years old"],
-  ["cour", "playground;court"]
+  ["la cour", "playground;court"]
 ]);

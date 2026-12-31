@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U5.5", [
-  ["arrivée (f);l'arrivée", "arrival;the arrival"],
+  ["l'arrivée", "arrival;the arrival"],
   ["D'un côté;D'une part", "on the one hand"],
   ["d'un autre côté;d'autre part", "on the other hand"],
   ["partout", "everywhere"],

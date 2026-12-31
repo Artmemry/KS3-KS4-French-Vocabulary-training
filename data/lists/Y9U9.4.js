@@ -5,8 +5,8 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U9.4", [
-  ["genre;le genre", "genre;type;sort"],
-  ["succès", "success"],
+  ["le genre", "genre;type;sort"],
+  ["le succès", "success"],
   ["liker", "to like"],
   ["l'ami", "friend (online)"],
   ["classique", "classical"],

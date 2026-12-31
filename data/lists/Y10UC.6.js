@@ -7,8 +7,8 @@
 BBA.list("Y10UC.6", [
   ["toutefois", "yet"],
   ["il vaut la peine de", "it is worth it to"],
-  ["enquête", "survey"],
-  ["fierté", "pride"],
+  ["l'enquête", "survey"],
+  ["la fierté", "pride"],
   ["où", "where"],
   ["elle", "she has;he has;one has"],
   ["un", "a"],
@@ -33,5 +33,5 @@ BBA.list("Y10UC.6", [
   ["connaître", "to know;be familiar with"],
   ["fou", "crazy"],
   ["sérieuse", "serious (f)"],
-  ["ami", "friend (m)"]
+  ["l'ami", "friend (m)"]
 ]);

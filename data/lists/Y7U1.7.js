@@ -5,7 +5,7 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y7U1.7", [
-  ["numéro", "number"],
+  ["le numéro", "number"],
   ["Quel âge as-tu ?", "How old are you?"],
   ["J'ai ... ans", "I am ... years old;i am...years old"],
   ["janvier", "January"],

@@ -10,7 +10,7 @@ BBA.list("Y11U5.11", [
   ["lourd", "heavy"],
   ["directement", "directly;straight away"],
   ["venir de + infinitive", "have just + infinitive (to)"],
-  ["valise (f);une valise;la valise", "suitcase;a suitcase;the suitcase"],
+  ["la valise;une valise", "suitcase;a suitcase;the suitcase"],
   ["appartenir à", "to belong to;belong to"],
   ["apporter", "to bring;to carry;carry;bring"],
   ["étrangère", "foreign f"],

@@ -14,8 +14,8 @@ BBA.list("Y10U2.15", [
   ["habituel", "usual"],
   ["d'habitude", "usually;normally"],
   ["l'adulte", "adult"],
-  ["couple", "couple"],
-  ["partenaire", "partner"],
+  ["le couple", "couple"],
+  ["le partenaire;la partenaire", "partner"],
   ["profiter de", "to take advantage;make the most of"],
   ["se marier", "to get married"],
   ["voudrait", "would like"]

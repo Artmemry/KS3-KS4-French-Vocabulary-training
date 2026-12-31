@@ -27,7 +27,7 @@ BBA.list("Y9U9.1", [
   ["absolument", "absolutely"],
   ["exactement", "exactly"],
   ["facilement", "easily"],
-  ["appareil", "device"],
+  ["l'appareil", "device"],
   ["s'identifier", "to identify with;to relate to"],
   ["économiser", "to save;to save money;to economise;to save up;save;economise"]
 ]);

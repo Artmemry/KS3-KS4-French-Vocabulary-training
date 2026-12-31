@@ -16,7 +16,7 @@ BBA.list("Y10U4.12", [
   ["le professeur;un professeur", "teacher"],
   ["l'uniforme;un uniforme", "the uniform;a uniform;uniform"],
   ["jouer", "to play;play"],
-  ["ami;amie;l'ami;un ami;l'amie;une amie", "friend;the friend;a friend"],
+  ["l'ami;un ami;l'amie;une amie", "friend;the friend;a friend"],
   ["strict;stricte", "strict"],
   ["facile", "easy"],
   ["amusant", "funny (m);amusing (m)"],

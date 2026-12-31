@@ -5,16 +5,16 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y11U6.7", [
-  ["gauche (f);la gauche;à gauche", "left;the left;a left"],
+  ["la gauche;à gauche", "left;the left;a left"],
   ["ailleurs", "somewhere else;besides"],
   ["loin (de)", "far (from)"],
   ["proche", "near"],
   ["à côté de", "next to;beside"],
-  ["distance (f);la distance;une distance", "distance;the distance;a distance"],
-  ["droite (f);la droite;à droite", "right;the right"],
-  ["face (f)", "front;face;side"],
-  ["mètre (m);le mètre;un mètre", "metre;the metre;a metre"],
-  ["route (f);la route;une route", "road;way;route;the road;a road;the route;a route"],
+  ["la distance;une distance", "distance;the distance;a distance"],
+  ["la droite;à droite", "right;the right"],
+  ["la face", "front;face;side"],
+  ["le mètre;un mètre", "metre;the metre;a metre"],
+  ["la route;une route", "road;way;route;the road;a road;the route;a route"],
   ["derrière", "behind;at the back"],
   ["devant", "in front of"],
   ["entre", "between;in between"],

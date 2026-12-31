@@ -30,10 +30,10 @@ BBA.list("Y10U3.18", [
   ["Ils se sont brûlés", "They burned themselves (mp)"],
   ["Elles se sont coupées", "They cut themselves (fp)"],
   ["Elles se sont brûlées", "They burned themselves (fp)"],
-  ["caisse", "checkout;till"],
-  ["carte", "card;map;credit card;menu"],
-  ["client", "customer;client"],
-  ["monnaie", "change;currency"],
+  ["la caisse", "checkout;till"],
+  ["la carte", "card;map;credit card;menu"],
+  ["le client", "customer;client"],
+  ["la monnaie", "change;currency"],
   ["voilà", "there;there you are"],
   ["donc", "therefore;so"],
   ["l'idée", "idea"],
@@ -68,5 +68,5 @@ BBA.list("Y10U3.18", [
   ["la soif", "the thirst"],
   ["sentir;se sentir", "to smell;to feel"],
   ["majeur;majeure", "major;main"],
-  ["couple", "couple"]
+  ["le couple", "couple"]
 ]);

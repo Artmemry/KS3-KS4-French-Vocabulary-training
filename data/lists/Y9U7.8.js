@@ -5,16 +5,16 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U7.8", [
-  ["égalité", "equality"],
-  ["identité", "identity"],
-  ["racisme", "racism"],
-  ["sexe;le sexe", "sex;gender"],
-  ["sexisme", "sexism"],
+  ["l'égalité", "equality"],
+  ["l'identité", "identity"],
+  ["le racisme", "racism"],
+  ["le sexe", "sex;gender"],
+  ["le sexisme", "sexism"],
   ["inclus", "included;inclusive"],
   ["incluse", "included;inclusive"],
   ["divers", "diverse"],
   ["diverse", "diverse"],
-  ["diversité", "diversity"],
+  ["la diversité", "diversity"],
   ["bisexuel", "bisexual"],
   ["bisexuelle", "bisexual"],
   ["homosexuel", "homosexual"],

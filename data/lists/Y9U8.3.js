@@ -5,10 +5,10 @@
    Add, remove or reorder freely: a word keeps its place in a student's
    progress as long as its French stays the same. */
 BBA.list("Y9U8.3", [
-  ["vélo;le vélo;du vélo", "cycling;biking;bicycle;cycle;bike"],
-  ["course", "running"],
-  ["yoga", "yoga"],
-  ["marche", "walking"],
+  ["le vélo;du vélo", "cycling;biking;bicycle;cycle;bike"],
+  ["la course", "running"],
+  ["le yoga", "yoga"],
+  ["la marche", "walking"],
   ["je ne suis pas d'accord avec", "I don't agree with"],
   ["marcher", "to walk;walk"],
   ["commun", "common"],
